@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2674:7753956@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T180000
+SUMMARY:Jefferson Township High School at Jefferson-Sparta (Middle School
+  Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105100721@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
@@ -40,6 +49,33 @@ DTEND;TZID=America/New_York:20261208T180000
 SUMMARY:West Morris Mendham at Jefferson Township High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7807523@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T164600
+DTEND;TZID=America/New_York:20261208T184600
+SUMMARY:Jefferson Township High School vs West Morris Mendham (Junior Var
+ sity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:46 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7801781@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Jefferson Township High School at West Milford High School (Varsi
+ ty Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7801782@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Jefferson Township High School at West Milford High School (Junio
+ r Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2642:7452926@northwest-jersey-athletic-conference
@@ -60,22 +96,22 @@ SUMMARY:Hanover Park High School at Jefferson Township High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:15 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7457634@northwest-jersey-athletic-conference
+UID:ds:2674:7807977@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T160000
 DTEND;TZID=America/New_York:20261217T180000
-SUMMARY:Vernon Township High School vs Jefferson Township High School (Va
+SUMMARY:Jefferson Township High School at Vernon Township High School (Va
  rsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7808021@northwest-jersey-athletic-conference
+UID:ds:2674:7533197@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Vernon Township High School vs Jefferson Township High School (Ju
+SUMMARY:Jefferson Township High School at Vernon Township High School (Ju
  nior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102155387@northwest-jersey-athletic-conference
@@ -114,31 +150,31 @@ SUMMARY:Pequannock High School at Jefferson Township High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7612635@northwest-jersey-athletic-conference
+UID:ds:2674:7612635@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T150000
 DTEND;TZID=America/New_York:20261229T170000
-SUMMARY:Roxbury High School vs Jefferson Township High School (Freshman G
+SUMMARY:Jefferson Township High School at Roxbury High School (Freshman G
  irls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:00 PM
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7533218@northwest-jersey-athletic-conference
+UID:ds:2674:7808403@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T183000
-SUMMARY:Roxbury High School vs Jefferson Township High School (Junior Var
+SUMMARY:Jefferson Township High School at Roxbury High School (Junior Var
  sity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7529463@northwest-jersey-athletic-conference
+UID:ds:2674:7529463@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
-SUMMARY:Roxbury High School vs Jefferson Township High School (Varsity Gi
+SUMMARY:Jefferson Township High School at Roxbury High School (Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7765848@northwest-jersey-athletic-conference
@@ -168,76 +204,94 @@ SUMMARY:Hackettstown High School vs Jefferson Township High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7457637@northwest-jersey-athletic-conference
+UID:ds:2674:7457637@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T180000
-SUMMARY:Newton High School at Jefferson Township High School (Varsity Gir
+SUMMARY:Jefferson Township High School vs Newton High School (Varsity Gir
  ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7533228@northwest-jersey-athletic-conference
+UID:ds:2674:7808717@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
-SUMMARY:Newton High School at Jefferson Township High School (Junior Vars
+SUMMARY:Jefferson Township High School vs Newton High School (Junior Vars
  ity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7808880@northwest-jersey-athletic-conference
+UID:ds:2674:7695008@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
-SUMMARY:Pope John XXIII High School vs Jefferson Township High School (Mi
+SUMMARY:Jefferson Township High School at Pope John XXIII High School (Mi
  ddle School Girls Girls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7529466@northwest-jersey-athletic-conference
+UID:ds:2649:7533230@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T181500
+SUMMARY:High Point High School vs Jefferson Township High School (Junior 
+ Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2649:7457640@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T200000
+SUMMARY:High Point High School vs Jefferson Township High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7809085@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
-SUMMARY:Mountain Lakes High School at Jefferson Township High School (Var
+SUMMARY:Jefferson Township High School vs Mountain Lakes High School (Var
  sity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7809132@northwest-jersey-athletic-conference
+UID:ds:2674:7809132@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
-SUMMARY:Mountain Lakes High School at Jefferson Township High School (Jun
+SUMMARY:Jefferson Township High School vs Mountain Lakes High School (Jun
  ior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7809253@northwest-jersey-athletic-conference
+UID:ds:2674:7809253@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
-SUMMARY:North Warren at Jefferson Township High School (Varsity Girls Gir
+SUMMARY:Jefferson Township High School vs North Warren (Varsity Girls Gir
  ls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7809306@northwest-jersey-athletic-conference
+UID:ds:2674:7809306@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
-SUMMARY:North Warren at Jefferson Township High School (Junior Varsity Gi
+SUMMARY:Jefferson Township High School vs North Warren (Junior Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2686:7709963@northwest-jersey-athletic-conference
+UID:ds:2674:7709963@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T160000
 DTEND;TZID=America/New_York:20270115T180000
-SUMMARY:Kittatinny High School at Jefferson Township High School (Freshma
+SUMMARY:Jefferson Township High School vs Kittatinny High School (Freshma
  n Girls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102541205@northwest-jersey-athletic-conference
@@ -276,22 +330,22 @@ SUMMARY:Villa Walsh Academy at Jefferson Township High School (Junior Var
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7457649@northwest-jersey-athletic-conference
+UID:ds:2674:7457649@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Vernon Township High School at Jefferson Township High School (Va
+SUMMARY:Jefferson Township High School vs Vernon Township High School (Va
  rsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7533258@northwest-jersey-athletic-conference
+UID:ds:2674:7533258@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
-SUMMARY:Vernon Township High School at Jefferson Township High School (Ju
+SUMMARY:Jefferson Township High School vs Vernon Township High School (Ju
  nior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7533262@northwest-jersey-athletic-conference
@@ -312,22 +366,22 @@ SUMMARY:Hackettstown High School at Jefferson Township High School (Varsi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7457652@northwest-jersey-athletic-conference
+UID:ds:2674:7457652@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
-SUMMARY:Newton High School vs Jefferson Township High School (Varsity Gir
+SUMMARY:Jefferson Township High School at Newton High School (Varsity Gir
  ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7533267@northwest-jersey-athletic-conference
+UID:ds:2674:7533267@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Newton High School vs Jefferson Township High School (Junior Vars
+SUMMARY:Jefferson Township High School at Newton High School (Junior Vars
  ity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102541307@northwest-jersey-athletic-conference
@@ -339,13 +393,13 @@ SUMMARY:Montville High School at Jefferson Township High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2686:7703688@northwest-jersey-athletic-conference
+UID:ds:2674:7703688@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
-SUMMARY:Kittatinny High School vs Jefferson Township High School (Freshma
+SUMMARY:Jefferson Township High School at Kittatinny High School (Freshma
  n Girls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102541323@northwest-jersey-athletic-conference
@@ -357,22 +411,22 @@ SUMMARY:Montville High School at Jefferson Township High School (Junior V
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2919:7484416@northwest-jersey-athletic-conference
+UID:ds:2674:7484416@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T163000
 DTEND;TZID=America/New_York:20270204T183000
-SUMMARY:Wallkill Valley High School vs Jefferson Township High School (Va
+SUMMARY:Jefferson Township High School at Wallkill Valley High School (Va
  rsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2919:7488086@northwest-jersey-athletic-conference
+UID:ds:2674:7488086@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T180000
 DTEND;TZID=America/New_York:20270204T200000
-SUMMARY:Wallkill Valley High School vs Jefferson Township High School (Ju
+SUMMARY:Jefferson Township High School at Wallkill Valley High School (Ju
  nior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 6:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7529520@northwest-jersey-athletic-conference
@@ -393,40 +447,58 @@ SUMMARY:Morris County School of Technology vs Jefferson Township High Sch
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7605002@northwest-jersey-athletic-conference
+UID:ds:2649:7457655@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T160000
+DTEND;TZID=America/New_York:20270209T180000
+SUMMARY:High Point High School at Jefferson Township High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2649:7533290@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T173000
+DTEND;TZID=America/New_York:20270209T193000
+SUMMARY:High Point High School at Jefferson Township High School (Junior 
+ Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7605002@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T140000
 DTEND;TZID=America/New_York:20270213T160000
-SUMMARY:Kinnelon High School vs Jefferson Township High School (Varsity G
+SUMMARY:Jefferson Township High School at Kinnelon High School (Varsity G
  irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 2:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7457660@northwest-jersey-athletic-conference
+UID:ds:2674:7457660@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T160000
 DTEND;TZID=America/New_York:20270216T180000
-SUMMARY:North Warren vs Jefferson Township High School (Varsity Girls Gir
+SUMMARY:Jefferson Township High School at North Warren (Varsity Girls Gir
  ls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7567356@northwest-jersey-athletic-conference
+UID:ds:2674:7567356@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T160000
 DTEND;TZID=America/New_York:20270216T180000
-SUMMARY:North Warren vs Jefferson Township High School (Freshman Girls Gi
+SUMMARY:Jefferson Township High School at North Warren (Freshman Girls Gi
  rls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7535062@northwest-jersey-athletic-conference
+UID:ds:2674:7535062@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T173000
 DTEND;TZID=America/New_York:20270216T193000
-SUMMARY:North Warren vs Jefferson Township High School (Junior Varsity Gi
+SUMMARY:Jefferson Township High School at North Warren (Junior Varsity Gi
  rls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7578754@northwest-jersey-athletic-conference
@@ -447,13 +519,13 @@ SUMMARY:Parsippany Hills High School at Jefferson Township High School (V
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7567372@northwest-jersey-athletic-conference
+UID:ds:2674:7567372@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270218T173000
 DTEND;TZID=America/New_York:20270218T193000
-SUMMARY:Parsippany High School at Jefferson Township High School (Junior 
+SUMMARY:Jefferson Township High School vs Parsippany High School (Junior 
  Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2791:7777296@northwest-jersey-athletic-conference
