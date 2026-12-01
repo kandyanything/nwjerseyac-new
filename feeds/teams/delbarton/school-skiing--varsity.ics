@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Northwest Jersey Athletic Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwest Jersey Athletic Conference — Delbarton School Vars
+ ity School Skiing
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7573-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T170000
+DTEND;TZID=America/New_York:20270113T190000
+SUMMARY:Delbarton School vs Slalom Race 1 (Varsity Boys School Skiing)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7574-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T170000
+DTEND;TZID=America/New_York:20270121T190000
+SUMMARY:Delbarton School vs Slalom Race 2 (Varsity Boys School Skiing)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7575-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T170000
+DTEND;TZID=America/New_York:20270128T190000
+SUMMARY:Delbarton School vs Varsity Only Slalom 3 (Varsity Boys School Sk
+ iing)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7576-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T190000
+SUMMARY:Delbarton School vs Giant Slalom Race 1 (Varsity Boys School Skii
+ ng)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7577-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T170000
+DTEND;TZID=America/New_York:20270211T190000
+SUMMARY:Delbarton School vs Giant Slalom Race 2 (Varsity Boys School Skii
+ ng)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7578-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270219T170000
+DTEND;TZID=America/New_York:20270219T190000
+SUMMARY:Delbarton School vs Varsity Only Giant Slalom 3 (Varsity Boys Sch
+ ool Skiing)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7579-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270222T170000
+DTEND;TZID=America/New_York:20270222T190000
+SUMMARY:Delbarton School vs JV Championships (Varsity Boys School Skiing)
+DESCRIPTION:Varsity Boys School Skiing - Home - 5:00 PM
+END:VEVENT
+END:VCALENDAR
