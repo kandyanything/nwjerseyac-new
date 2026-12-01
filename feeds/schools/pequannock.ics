@@ -3622,7 +3622,7 @@ SUMMARY:Pequannock High School vs Morris County School of Technology (Jun
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7647010@northwest-jersey-athletic-conference
+UID:ds:42130:7807913@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
@@ -3955,7 +3955,7 @@ SUMMARY:Pequannock High School vs Parsippany High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2913:7720177@northwest-jersey-athletic-conference
+UID:ds:2913:7808648@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T200000
@@ -4054,7 +4054,7 @@ SUMMARY:Pequannock High School at Hanover Park High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7808827@northwest-jersey-athletic-conference
+UID:ds:2642:7456154@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
@@ -4702,7 +4702,7 @@ SUMMARY:Pequannock High School at Whippany Park High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2940:7810141@northwest-jersey-athletic-conference
+UID:ds:2940:7539804@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T181500
 DTEND;TZID=America/New_York:20270128T201500
@@ -5179,16 +5179,6 @@ SUMMARY:Pequannock High School vs Morristown Beard School (Varsity Boys B
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_11045_20270405t200000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T160000
-DTEND;TZID=America/New_York:20270405T180000
-SUMMARY:Morristown Beard School at Pequannock High School (Varsity Baseba
- ll)
-DESCRIPTION:Varsity Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_11087_20270405t200000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -5197,6 +5187,16 @@ DTEND;TZID=America/New_York:20270405T180000
 SUMMARY:Morristown Beard School vs Pequannock High School (Junior Varsity
   Baseball)
 DESCRIPTION:Junior Varsity Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_11045_20270405t200000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T160000
+DTEND;TZID=America/New_York:20270405T180000
+SUMMARY:Morristown Beard School at Pequannock High School (Varsity Baseba
+ ll)
+DESCRIPTION:Varsity Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103486690@northwest-jersey-athletic-conference
@@ -5335,6 +5335,15 @@ SUMMARY:Kittatinny High School at Pequannock High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105909393@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T160000
+DTEND;TZID=America/New_York:20270420T180000
+SUMMARY:Pequannock High School at Sparta High School (Freshman Boys Baseb
+ all)
+DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103486691@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T160000
@@ -5360,15 +5369,6 @@ DTEND;TZID=America/New_York:20270420T180000
 SUMMARY:Sparta High School at Pequannock High School (Junior Varsity Boys
   Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2881:7823852@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270420T160000
-DTEND;TZID=America/New_York:20270420T180000
-SUMMARY:Sparta High School vs Pequannock High School (Freshman Boys Baseb
- all)
-DESCRIPTION:Freshman Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105098350@northwest-jersey-athletic-conference
@@ -5668,13 +5668,13 @@ SUMMARY:Kinnelon High School at Pequannock High School (Varsity Boys Base
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2686:7594250@northwest-jersey-athletic-conference
+UID:arb:105908597@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T160000
 DTEND;TZID=America/New_York:20270518T180000
-SUMMARY:Kittatinny High School vs Pequannock High School (Varsity Boys Bo
+SUMMARY:Pequannock High School at Kittatinny High School (Varsity Boys Bo
  ys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:00 PM
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2940:7757265@northwest-jersey-athletic-conference
