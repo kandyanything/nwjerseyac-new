@@ -48,7 +48,8 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
         var all = (data.selections || []).filter(function (s) {
-            return s && s.name && s.school && s.sport && s.year;
+            // School is optional: a name listed without one still shows, just with no logo.
+            return s && s.name && s.sport && s.year;
         });
         if (!all.length) return;     // leave the empty-state line showing
         empty.hidden = true;
@@ -292,7 +293,7 @@ document.addEventListener('DOMContentLoaded', function () {
             img.onerror = function () { this.style.display = 'none'; };
             school.appendChild(img);
         }
-        school.appendChild(document.createTextNode(s.school));
+        school.appendChild(document.createTextNode(s.school || ''));
         li.appendChild(school);
 
         if (s.position) {
