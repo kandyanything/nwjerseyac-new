@@ -27,6 +27,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var TEAM_ORDER = ['first team', 'second team', 'third team', 'honorable mention'];
     var wanted = new URLSearchParams(location.search).get('sport');
+    // ?division=Liberty opens the sport already narrowed to that division.
+    var wantedDivision = new URLSearchParams(location.search).get('division');
 
     var selections = [];          // the chosen sport's honorees, every year
     var crests = {};
@@ -74,6 +76,11 @@ document.addEventListener('DOMContentLoaded', function () {
         controls.hidden = false;
         buildYears();
         buildDivisions();
+        if (wantedDivision && divisionSel) {
+            [].slice.call(divisionSel.options).forEach(function (o) {
+                if (o.value.toLowerCase() === wantedDivision.toLowerCase()) divisionSel.value = o.value;
+            });
+        }
         render();
     }).catch(function () { /* the empty-state line stays */ });
 
