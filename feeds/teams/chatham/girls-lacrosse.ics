@@ -364,15 +364,6 @@ SUMMARY:Chatham High School vs Morristown High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7655079@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270429T160000
-DTEND;TZID=America/New_York:20270429T180000
-SUMMARY:Chatham High School vs Ridgewood High School (Varsity Girls Girls
-  Lacrosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2564:7695098@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270429T160000
@@ -382,7 +373,16 @@ SUMMARY:Chatham High School at Ridgewood High School (Freshman Girls Girl
 DESCRIPTION:Freshman Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7695080@northwest-jersey-athletic-conference
+UID:ds:2564:7806563@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T160000
+DTEND;TZID=America/New_York:20270429T180000
+SUMMARY:Chatham High School vs Ridgewood High School (Varsity Girls Girls
+  Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7806578@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270429T173000
 DTEND;TZID=America/New_York:20270429T193000
@@ -416,5 +416,23 @@ DTEND;TZID=America/New_York:20270506T180000
 SUMMARY:Chatham High School vs Westfield High School (Freshman Girls Girl
  s Lacrosse)
 DESCRIPTION:Freshman Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7655079@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Chatham High School vs Ridgewood High School (Varsity Girls Girls
+  Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7695080@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T173000
+DTEND;TZID=America/New_York:20270518T193000
+SUMMARY:Chatham High School vs Ridgewood High School (Junior Varsity Girl
+ s Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 END:VCALENDAR
