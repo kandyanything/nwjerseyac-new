@@ -517,7 +517,7 @@ SUMMARY:Mountain Lakes High School at Newton High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7645091@northwest-jersey-athletic-conference
+UID:ds:2790:7807494@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
 DTEND;TZID=America/New_York:20261208T180000
@@ -544,7 +544,7 @@ SUMMARY:Vernon Township High School vs North Warren (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2940:7807472@northwest-jersey-athletic-conference
+UID:ds:2940:7519450@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
 DTEND;TZID=America/New_York:20261208T180000
@@ -1246,15 +1246,6 @@ SUMMARY:Morristown Beard School at Caldwell (Freshman Boys Boys Basketbal
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_12354_20261210t210000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T160000
-DTEND;TZID=America/New_York:20261210T180000
-SUMMARY:Morristown Beard School vs + JV at Caldwell (Boys Boys Basketball)
-DESCRIPTION:Boys Boys Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_10843_20261210t210000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -1262,6 +1253,15 @@ DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T180000
 SUMMARY:Morristown Beard School vs and JV @ Caldwell (Boys Boys Basketbal
  l)
+DESCRIPTION:Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_12354_20261210t210000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Morristown Beard School vs + JV at Caldwell (Boys Boys Basketball)
 DESCRIPTION:Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1505,9 +1505,19 @@ UID:arb:104967269@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Madison High School at Scotch Plains-Fanwood High School (Freshma
- n Boys Boys Basketball)
+SUMMARY:[Canceled] Madison High School at Scotch Plains-Fanwood High Scho
+ ol (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104967224@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Madison High School at Scotch Plains-Fanwood High School (Junior 
+ Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102839099@northwest-jersey-athletic-conference
@@ -1717,13 +1727,13 @@ SUMMARY:Wallkill Valley High School at Indian Hills High School (Freshman
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104967224@northwest-jersey-athletic-conference
+UID:arb:104967196@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T103000
 DTEND;TZID=America/New_York:20261212T123000
-SUMMARY:Madison High School at Scotch Plains-Fanwood High School (Junior 
- Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:30 AM
+SUMMARY:Madison High School at Scotch Plains-Fanwood High School (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104088605@northwest-jersey-athletic-conference
@@ -1824,15 +1834,6 @@ DTEND;TZID=America/New_York:20261212T133000
 SUMMARY:Wallkill Valley High School at Indian Hills High School (Junior V
  arsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104967196@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T120000
-DTEND;TZID=America/New_York:20261212T140000
-SUMMARY:Madison High School at Scotch Plains-Fanwood High School (Varsity
-  Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104088611@northwest-jersey-athletic-conference
@@ -2007,7 +2008,7 @@ SUMMARY:Parsippany High School at River Dell Regional High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7801972@northwest-jersey-athletic-conference
+UID:ds:2790:7600417@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T181500
@@ -2035,7 +2036,7 @@ SUMMARY:Vernon Township High School vs TBA NJ (Middle School Boys Boys Ba
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7801988@northwest-jersey-athletic-conference
+UID:ds:2790:7600418@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T173000
 DTEND;TZID=America/New_York:20261214T193000
@@ -2470,7 +2471,7 @@ SUMMARY:Morris Knolls High School vs Chatham High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7807913@northwest-jersey-athletic-conference
+UID:ds:42130:7647010@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
@@ -3398,7 +3399,7 @@ SUMMARY:Kinnelon High School at Kittatinny High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7647014@northwest-jersey-athletic-conference
+UID:ds:42130:7783017@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
@@ -3910,7 +3911,7 @@ SUMMARY:Morris County School of Technology vs Lenape Valley High School (
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7808267@northwest-jersey-athletic-conference
+UID:ds:42130:7704562@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
@@ -4561,7 +4562,7 @@ SUMMARY:Mountain Lakes High School at TBA NJAC (Varsity Boys Boys Basketb
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7787859@northwest-jersey-athletic-conference
+UID:ds:2685:7647454@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T133000
@@ -5116,7 +5117,7 @@ SUMMARY:Kittatinny High School vs North Warren (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7808555@northwest-jersey-athletic-conference
+UID:ds:2694:7706874@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T173000
 DTEND;TZID=America/New_York:20270104T193000
@@ -5764,7 +5765,7 @@ SUMMARY:Pope John XXIII High School at Randolph High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7808711@northwest-jersey-athletic-conference
+UID:ds:2887:7504487@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -6584,7 +6585,7 @@ SUMMARY:Morris County School of Technology vs Sussex County Technical Hig
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7808979@northwest-jersey-athletic-conference
+UID:ds:2887:7647024@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T113000
 DTEND;TZID=America/New_York:20270109T133000
@@ -6664,7 +6665,7 @@ SUMMARY:Dover High School at Dover Middle School (Middle School Boys Boys
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7809014@northwest-jersey-athletic-conference
+UID:ds:2685:7636455@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
@@ -6899,7 +6900,7 @@ SUMMARY:Sparta High School at Delbarton School (Freshman Boys Boys Basket
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7568439@northwest-jersey-athletic-conference
+UID:ds:2909:7809093@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
@@ -7008,7 +7009,7 @@ SUMMARY:Hopatcong High School at Lenape Valley High School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7542393@northwest-jersey-athletic-conference
+UID:ds:42130:7809138@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -7359,7 +7360,7 @@ SUMMARY:West Morris Mendham vs Morristown High School (Freshman Boys Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7534597@northwest-jersey-athletic-conference
+UID:ds:2564:7535214@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -7465,7 +7466,7 @@ SUMMARY:Newton High School at Glen Meadow Middle School (Middle School Bo
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7769736@northwest-jersey-athletic-conference
+UID:ds:2816:7809289@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -7628,7 +7629,7 @@ SUMMARY:Morris Catholic High School vs Mountain Lakes High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7809301@northwest-jersey-athletic-conference
+UID:ds:2761:7506310@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -7836,7 +7837,7 @@ SUMMARY:Dover High School at Dover Middle School (Middle School Boys Boys
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7809367@northwest-jersey-athletic-conference
+UID:ds:2685:7636457@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T160000
 DTEND;TZID=America/New_York:20270115T180000
@@ -8315,7 +8316,7 @@ SUMMARY:Pequannock High School at Morris County School of Technology (Jun
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7809494@northwest-jersey-athletic-conference
+UID:ds:42130:7647028@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T113000
 DTEND;TZID=America/New_York:20270118T133000
@@ -8450,7 +8451,7 @@ SUMMARY:Hackettstown High School vs Hopatcong High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7539098@northwest-jersey-athletic-conference
+UID:ds:2685:7809524@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T193000
@@ -8468,7 +8469,7 @@ SUMMARY:North Warren at Sussex County Technical High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7506325@northwest-jersey-athletic-conference
+UID:ds:2887:7535687@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T173000
 DTEND;TZID=America/New_York:20270118T193000
@@ -8540,7 +8541,7 @@ SUMMARY:Hackettstown High School vs Hopatcong High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7457522@northwest-jersey-athletic-conference
+UID:ds:2685:7809543@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T210000
@@ -8613,7 +8614,7 @@ SUMMARY:Hopatcong High School vs Newton High School (Freshman Boys Boys B
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7809572@northwest-jersey-athletic-conference
+UID:ds:2685:7636458@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -8622,7 +8623,7 @@ SUMMARY:Kinnelon High School at Pequannock Valley MS (Middle School Boys
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7809590@northwest-jersey-athletic-conference
+UID:ds:2754:7769949@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -9028,7 +9029,7 @@ SUMMARY:Wallkill Valley High School at Parsippany High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7647030@northwest-jersey-athletic-conference
+UID:ds:42130:7809705@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
@@ -9100,7 +9101,7 @@ SUMMARY:Chatham High School at Delbarton School (Varsity Boys Boys Basket
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7809719@northwest-jersey-athletic-conference
+UID:ds:2594:7457462@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
@@ -9145,7 +9146,7 @@ SUMMARY:Morris Catholic High School vs Morristown Beard School (Varsity B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7561532@northwest-jersey-athletic-conference
+UID:ds:2790:7809725@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
@@ -9440,7 +9441,7 @@ SUMMARY:Sussex County Tech High School at Dover High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7809817@northwest-jersey-athletic-conference
+UID:ds:2909:7665340@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
 DTEND;TZID=America/New_York:20270122T180000
@@ -9575,7 +9576,7 @@ SUMMARY:Morristown High School vs Sparta High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7809838@northwest-jersey-athletic-conference
+UID:ds:2816:7554784@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T173000
 DTEND;TZID=America/New_York:20270122T193000
@@ -9674,7 +9675,7 @@ SUMMARY:High Point High School vs Wallkill Valley High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7457432@northwest-jersey-athletic-conference
+UID:ds:2661:7809855@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T210000
@@ -9746,22 +9747,22 @@ SUMMARY:Madison High School vs Pequannock High School (Freshman Boys Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7573205@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270123T100000
-DTEND;TZID=America/New_York:20270123T120000
-SUMMARY:Chatham High School at Governor Livingston High School (Junior Va
- rsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2564:7809881@northwest-jersey-athletic-conference
+UID:ds:2564:7573206@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T120000
 SUMMARY:Chatham High School at Governor Livingston High School (Freshman 
  Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7809880@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T120000
+SUMMARY:Chatham High School at Governor Livingston High School (Junior Va
+ rsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2694:7707020@northwest-jersey-athletic-conference
@@ -9991,7 +9992,7 @@ SUMMARY:Morris Catholic High School vs DePaul Catholic High School (Junio
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7506329@northwest-jersey-athletic-conference
+UID:ds:2887:7809947@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T173000
 DTEND;TZID=America/New_York:20270125T193000
@@ -10118,7 +10119,7 @@ SUMMARY:Chatham High School at Morristown High School (Freshman Boys Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7582582@northwest-jersey-athletic-conference
+UID:ds:2594:7809983@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
@@ -10308,7 +10309,7 @@ SUMMARY:Hanover Park High School vs Whippany Park High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2649:7521630@northwest-jersey-athletic-conference
+UID:ds:2649:7810005@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -10533,7 +10534,7 @@ SUMMARY:Sparta High School at Montville High School (Freshman Boys Boys B
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7542377@northwest-jersey-athletic-conference
+UID:ds:2685:7810058@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T160000
 DTEND;TZID=America/New_York:20270127T180000
@@ -10974,7 +10975,7 @@ SUMMARY:Hopatcong High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7621394@northwest-jersey-athletic-conference
+UID:ds:2887:7810206@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
@@ -11028,7 +11029,7 @@ SUMMARY:Morris Catholic High School vs Hunterdon Central Regional High (F
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7810214@northwest-jersey-athletic-conference
+UID:ds:2887:7621418@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T113000
 DTEND;TZID=America/New_York:20270130T133000
@@ -11073,7 +11074,7 @@ SUMMARY:Morris Catholic High School vs Hunterdon Central Regional High (V
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7538999@northwest-jersey-athletic-conference
+UID:ds:2838:7810218@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T130000
 DTEND;TZID=America/New_York:20270130T150000
