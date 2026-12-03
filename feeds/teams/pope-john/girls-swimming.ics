@@ -24,13 +24,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2816:7838573@northwest-jersey-athletic-conference
+UID:ds:2686:7838573@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T120000
-SUMMARY:Pope John XXIII High School at Kittatinny High School (Varsity Gi
+SUMMARY:Kittatinny High School vs Pope John XXIII High School (Varsity Gi
  rls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 10:00 AM
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2816:7807410@northwest-jersey-athletic-conference
@@ -42,7 +42,7 @@ SUMMARY:Pope John XXIII High School vs Vernon Township High School (Varsi
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7610058@northwest-jersey-athletic-conference
+UID:ds:2694:7807535@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T180000
 DTEND;TZID=America/New_York:20261208T200000
@@ -60,7 +60,7 @@ SUMMARY:Newton High School vs Pope John XXIII High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7807842@northwest-jersey-athletic-conference
+UID:ds:2816:7703822@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -103,5 +103,14 @@ DTEND;TZID=America/New_York:20270120T180000
 SUMMARY:Pope John XXIII High School at Blair Academy (Varsity Girls Girls
   Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2816:7838854@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T120000
+SUMMARY:Pope John XXIII High School at TBA NJAC (Varsity Girls Girls Swim
+ ming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 10:00 AM
 END:VEVENT
 END:VCALENDAR
