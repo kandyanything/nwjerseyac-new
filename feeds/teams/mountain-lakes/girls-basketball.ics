@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2754:7807383@northwest-jersey-athletic-conference
+UID:ds:2754:7769805@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T160000
 DTEND;TZID=America/New_York:20261204T180000
@@ -42,22 +42,13 @@ SUMMARY:Villa Walsh Academy vs Mountain Lakes High School (Middle School
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7769913@northwest-jersey-athletic-conference
+UID:ds:2754:7808441@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T170000
 DTEND;TZID=America/New_York:20261207T190000
 SUMMARY:Mountain Lakes High School vs Rockaway Valley School (Middle Scho
  ol Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2754:7807479@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T180000
-SUMMARY:Mountain Lakes High School vs Newton High School (Junior Varsity 
- Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2754:7807480@northwest-jersey-athletic-conference
@@ -69,6 +60,15 @@ SUMMARY:Mountain Lakes High School vs Newton High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2754:7538485@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Mountain Lakes High School vs Newton High School (Junior Varsity 
+ Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2754:7782752@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -78,15 +78,6 @@ SUMMARY:Mountain Lakes High School at Bernardsville Middle School (Middle
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7718781@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T163000
-DTEND;TZID=America/New_York:20261210T183000
-SUMMARY:Mountain Lakes High School at Hillsborough Athletics (Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2754:7726954@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T163000
@@ -94,6 +85,15 @@ DTEND;TZID=America/New_York:20261210T183000
 SUMMARY:Mountain Lakes High School at Hillsborough Athletics (Junior Vars
  ity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2754:7718781@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T163000
+DTEND;TZID=America/New_York:20261210T183000
+SUMMARY:Mountain Lakes High School at Hillsborough Athletics (Varsity Gir
+ ls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2754:7769769@northwest-jersey-athletic-conference
@@ -114,7 +114,7 @@ SUMMARY:Academy of Saint Elizabeth at Mountain Lakes High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7807792@northwest-jersey-athletic-conference
+UID:ds:2754:7769777@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T180000
@@ -141,7 +141,7 @@ SUMMARY:Madison High School vs Mountain Lakes High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7807938@northwest-jersey-athletic-conference
+UID:ds:2754:7769779@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T180000
@@ -177,7 +177,7 @@ SUMMARY:Mountain Lakes High School at Morris Plains Borough MS (Middle Sc
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7808140@northwest-jersey-athletic-conference
+UID:ds:2754:7740232@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
@@ -204,7 +204,7 @@ SUMMARY:Mountain Lakes High School vs Alfred C MacKinnon Middle School (M
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7706357@northwest-jersey-athletic-conference
+UID:ds:2754:7783081@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
@@ -213,13 +213,22 @@ SUMMARY:Mountain Lakes High School vs Bernards High School (Junior Varsit
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7783093@northwest-jersey-athletic-conference
+UID:ds:2754:7706360@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
 SUMMARY:Mountain Lakes High School vs Bernards High School (Varsity Girls
   Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2754:7783152@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T110000
+DTEND;TZID=America/New_York:20261228T130000
+SUMMARY:Mountain Lakes High School at Hackettstown High School (Junior Va
+ rsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2754:7658729@northwest-jersey-athletic-conference
@@ -231,15 +240,6 @@ SUMMARY:Mountain Lakes High School at Hackettstown High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7658783@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261228T110000
-DTEND;TZID=America/New_York:20261228T130000
-SUMMARY:Mountain Lakes High School at Hackettstown High School (Junior Va
- rsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2754:7783169@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T100000
@@ -249,7 +249,7 @@ SUMMARY:Mountain Lakes High School at Hackettstown High School (Junior Va
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7783175@northwest-jersey-athletic-conference
+UID:ds:2754:7783177@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T114500
 DTEND;TZID=America/New_York:20261229T134500
