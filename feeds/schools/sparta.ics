@@ -740,15 +740,6 @@ SUMMARY:Hackettstown High School vs Sparta High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7567336@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260912T113000
-DTEND;TZID=America/New_York:20260912T133000
-SUMMARY:Hackettstown High School vs Sparta High School (Junior Varsity Gi
- rls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2634:7496377@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260912T113000
@@ -756,6 +747,15 @@ DTEND;TZID=America/New_York:20260912T133000
 SUMMARY:Hackettstown High School vs Sparta High School (Freshman Girls Gi
  rls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2634:7567336@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T113000
+DTEND;TZID=America/New_York:20260912T133000
+SUMMARY:Hackettstown High School vs Sparta High School (Junior Varsity Gi
+ rls Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99481415@northwest-jersey-athletic-conference
@@ -2106,15 +2106,6 @@ SUMMARY:Kinnelon High School at Sparta High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7461962@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T160000
-DTEND;TZID=America/New_York:20261008T180000
-SUMMARY:Pope John XXIII High School vs Sparta High School (Varsity Girls 
- Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2816:7676280@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T160000
@@ -2122,6 +2113,15 @@ DTEND;TZID=America/New_York:20261008T180000
 SUMMARY:Pope John XXIII High School at Sparta High School (Middle School 
  Girls Field Hockey)
 DESCRIPTION:Middle School Girls Field Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2816:7461962@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T160000
+DTEND;TZID=America/New_York:20261008T180000
+SUMMARY:Pope John XXIII High School vs Sparta High School (Varsity Girls 
+ Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2881:7631925@northwest-jersey-athletic-conference
@@ -3725,9 +3725,10 @@ UID:arb:102333655@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
-SUMMARY:Morris Hills High School vs Sparta High School (Freshman Girls Gi
- rls Basketball)
+SUMMARY:[Canceled] Morris Hills High School vs Sparta High School (Freshm
+ an Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 10:00 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2674:7534604@northwest-jersey-athletic-conference
@@ -4124,15 +4125,6 @@ SUMMARY:Morristown High School at Sparta High School (Freshman Boys Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2649:7576845@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T180000
-DTEND;TZID=America/New_York:20270105T200000
-SUMMARY:High Point High School vs Sparta High School (Varsity Boys Boys S
- wimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2649:7808644@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
@@ -4140,6 +4132,15 @@ DTEND;TZID=America/New_York:20270105T200000
 SUMMARY:High Point High School vs Sparta High School (Varsity Girls Girls
   Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2649:7576845@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T200000
+SUMMARY:High Point High School vs Sparta High School (Varsity Boys Boys S
+ wimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2881:7808642@northwest-jersey-athletic-conference
@@ -4250,7 +4251,7 @@ SUMMARY:Montville High School at Sparta High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7457549@northwest-jersey-athletic-conference
+UID:ds:2816:7808708@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -4630,7 +4631,7 @@ SUMMARY:Chatham High School vs Sparta High School (Junior Varsity Girls G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7803419@northwest-jersey-athletic-conference
+UID:ds:2881:7758701@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -4936,7 +4937,7 @@ SUMMARY:Sparta High School at Morris Knolls High School (Freshman Girls G
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7702697@northwest-jersey-athletic-conference
+UID:ds:2661:7809631@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T150000
 DTEND;TZID=America/New_York:20270120T170000
@@ -5116,7 +5117,7 @@ SUMMARY:Sparta High School at Vernon Township High School (Middle School
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2686:7809766@northwest-jersey-athletic-conference
+UID:ds:2686:7570188@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T200000
@@ -5827,7 +5828,7 @@ SUMMARY:Sparta High School at Northern Highlands Regional High School (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7727627@northwest-jersey-athletic-conference
+UID:ds:2881:7805089@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270218T161500
 DTEND;TZID=America/New_York:20270218T181500
