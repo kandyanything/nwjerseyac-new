@@ -594,15 +594,6 @@ SUMMARY:Hopatcong High School at North Warren (Varsity Coed Coed Cheerlea
 DESCRIPTION:Varsity Coed Coed Cheerleading - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7504574@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T154500
-DTEND;TZID=America/New_York:20260921T174500
-SUMMARY:Hopatcong High School vs Wallkill Valley High School (Varsity Gir
- ls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7509533@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260921T154500
@@ -612,13 +603,13 @@ SUMMARY:Hopatcong High School at Wallkill Valley High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7544887@northwest-jersey-athletic-conference
+UID:ds:2661:7504574@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T160000
-DTEND;TZID=America/New_York:20260921T180000
-SUMMARY:Hopatcong High School at Warren County Tech High (Varsity Girls G
- irls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:00 PM
+DTSTART;TZID=America/New_York:20260921T154500
+DTEND;TZID=America/New_York:20260921T174500
+SUMMARY:Hopatcong High School vs Wallkill Valley High School (Varsity Gir
+ ls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7532954@northwest-jersey-athletic-conference
@@ -628,6 +619,15 @@ DTEND;TZID=America/New_York:20260921T180000
 SUMMARY:Hopatcong High School vs North Warren (Junior Varsity Boys Footba
  ll)
 DESCRIPTION:Junior Varsity Boys Football - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7544887@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260921T160000
+DTEND;TZID=America/New_York:20260921T180000
+SUMMARY:Hopatcong High School at Warren County Tech High (Varsity Girls G
+ irls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2649:7577632@northwest-jersey-athletic-conference
@@ -815,15 +815,6 @@ SUMMARY:Hopatcong High School at Lenape Valley High School (Varsity Coed
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7577633@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260930T154500
-DTEND;TZID=America/New_York:20260930T174500
-SUMMARY:Lenape Valley High School vs Hopatcong High School (Varsity Boys 
- Boys Cross Country)
-DESCRIPTION:Varsity Boys Boys Cross Country - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7601455@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T160000
@@ -831,15 +822,6 @@ DTEND;TZID=America/New_York:20260930T180000
 SUMMARY:Hopatcong High School at Lenape Valley High School (Varsity Coed 
  Coed Cross Country)
 DESCRIPTION:Varsity Coed Coed Cross Country - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2694:7601455@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260930T160000
-DTEND;TZID=America/New_York:20260930T180000
-SUMMARY:Lenape Valley High School vs Hopatcong High School (Varsity Girls
-  Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7646998@northwest-jersey-athletic-conference
@@ -1454,7 +1436,7 @@ SUMMARY:Hopatcong High School at Mount Olive High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807613@northwest-jersey-athletic-conference
+UID:ds:2661:7537440@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T180000
@@ -1535,7 +1517,7 @@ SUMMARY:Hackettstown High School at Hopatcong High School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7457675@northwest-jersey-athletic-conference
+UID:ds:2661:7807819@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -3155,15 +3137,6 @@ DTEND;TZID=America/New_York:20270415T180000
 SUMMARY:Hopatcong High School vs Newton High School (Varsity Boys Boys Te
  nnis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2694:7568347@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270415T160000
-DTEND;TZID=America/New_York:20270415T180000
-SUMMARY:Lenape Valley High School at Hopatcong High School (Varsity Boys 
- Boys Track and Field)
-DESCRIPTION:Varsity Boys Boys Track and Field - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7645917@northwest-jersey-athletic-conference
