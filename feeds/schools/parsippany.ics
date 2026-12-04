@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2790:7553575@northwest-jersey-athletic-conference
+UID:ds:2694:7553575@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260817T110000
 DTEND;TZID=America/New_York:20260817T130000
-SUMMARY:Parsippany High School vs Lenape Valley High School (Varsity Boys
+SUMMARY:Lenape Valley High School at Parsippany High School (Varsity Boys
   Football)
-DESCRIPTION:Varsity Boys Football - Home - 11:00 AM
+DESCRIPTION:Varsity Boys Football - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7553593@northwest-jersey-athletic-conference
@@ -461,15 +461,6 @@ SUMMARY:Morris Catholic High School at Parsippany High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7496786@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T160000
-DTEND;TZID=America/New_York:20260908T180000
-SUMMARY:Morris County School of Technology at Parsippany High School (Jun
- ior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:42130:7496768@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T160000
@@ -477,6 +468,15 @@ DTEND;TZID=America/New_York:20260908T180000
 SUMMARY:Morris County School of Technology at Parsippany High School (Var
  sity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7496786@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T160000
+DTEND;TZID=America/New_York:20260908T180000
+SUMMARY:Morris County School of Technology at Parsippany High School (Jun
+ ior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7510209@northwest-jersey-athletic-conference
@@ -869,22 +869,22 @@ SUMMARY:Parsippany High School at Butler High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7494450@northwest-jersey-athletic-conference
+UID:ds:2694:7494450@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Parsippany High School at Lenape Valley High School (Varsity Boys
+SUMMARY:Lenape Valley High School vs Parsippany High School (Varsity Boys
   Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7494538@northwest-jersey-athletic-conference
+UID:ds:2694:7494538@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Parsippany High School at Lenape Valley High School (Junior Varsi
+SUMMARY:Lenape Valley High School vs Parsippany High School (Junior Varsi
  ty Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7548781@northwest-jersey-athletic-conference
@@ -2220,7 +2220,7 @@ SUMMARY:Morris County School of Technology vs Parsippany High School (Var
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7807556@northwest-jersey-athletic-conference
+UID:ds:2790:7807557@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
 DTEND;TZID=America/New_York:20261209T180000
@@ -2337,7 +2337,7 @@ SUMMARY:Hackettstown High School at Parsippany High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807761@northwest-jersey-athletic-conference
+UID:ds:2661:7667427@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T181500
 DTEND;TZID=America/New_York:20261212T201500
@@ -2715,7 +2715,7 @@ SUMMARY:Parsippany High School at West Morris Mendham (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7808168@northwest-jersey-athletic-conference
+UID:ds:2790:7578103@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T130000
 DTEND;TZID=America/New_York:20261219T150000
@@ -2832,7 +2832,7 @@ SUMMARY:Montville High School at Parsippany High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7808240@northwest-jersey-athletic-conference
+UID:ds:2790:7637811@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T210000
@@ -2877,7 +2877,7 @@ SUMMARY:Newton High School at Parsippany High School (Junior Varsity Girl
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7777277@northwest-jersey-athletic-conference
+UID:ds:2790:7819717@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -3021,7 +3021,7 @@ SUMMARY:Parsippany High School at Hillsborough Athletics (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7667494@northwest-jersey-athletic-conference
+UID:ds:2790:7808426@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T194500
 DTEND;TZID=America/New_York:20261230T214500
@@ -3255,7 +3255,7 @@ SUMMARY:Parsippany High School vs Bernards High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7808805@northwest-jersey-athletic-conference
+UID:ds:2790:7776725@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T190000
@@ -3417,7 +3417,7 @@ SUMMARY:Parsippany High School at Passaic County Technical Institute (Var
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7808994@northwest-jersey-athletic-conference
+UID:ds:2790:7808995@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T201500
 DTEND;TZID=America/New_York:20270109T221500
@@ -3471,7 +3471,7 @@ SUMMARY:Mountain Lakes High School vs Parsippany High School (Freshman Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7642000@northwest-jersey-athletic-conference
+UID:ds:2790:7809099@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
@@ -3499,7 +3499,7 @@ SUMMARY:Mountain Lakes High School vs Parsippany High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7669423@northwest-jersey-athletic-conference
+UID:ds:2790:7809144@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -3508,13 +3508,13 @@ SUMMARY:Parsippany High School at Randolph High School (Junior Varsity Gi
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7637891@northwest-jersey-athletic-conference
+UID:ds:2694:7637891@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T200000
-SUMMARY:Parsippany High School vs Lenape Valley High School (Varsity Boys
+SUMMARY:Lenape Valley High School at Parsippany High School (Varsity Boys
   Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2754:7457483@northwest-jersey-athletic-conference
@@ -3526,13 +3526,22 @@ SUMMARY:Mountain Lakes High School vs Parsippany High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7578393@northwest-jersey-athletic-conference
+UID:ds:2790:7809171@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Parsippany High School at Randolph High School (Varsity Girls Gir
  ls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2694:7809067@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lenape Valley High School at Parsippany High School (Varsity Boys
+  Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7809067@northwest-jersey-athletic-conference
@@ -3553,13 +3562,13 @@ SUMMARY:Parsippany High School at Pequannock High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7776731@northwest-jersey-athletic-conference
+UID:ds:2694:7776731@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T190000
-SUMMARY:Parsippany High School vs Lenape Valley High School (Varsity Girl
+SUMMARY:Lenape Valley High School at Parsippany High School (Varsity Girl
  s Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Home - 5:00 PM
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7809217@northwest-jersey-athletic-conference
@@ -3599,7 +3608,7 @@ SUMMARY:Kittatinny High School vs Parsippany High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7778357@northwest-jersey-athletic-conference
+UID:ds:2790:7788613@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T190000
@@ -3627,7 +3636,7 @@ SUMMARY:Morristown Beard School at Parsippany High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7809343@northwest-jersey-athletic-conference
+UID:ds:2790:7457485@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T210000
@@ -3654,7 +3663,7 @@ SUMMARY:Parsippany High School at Parsippany High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7578421@northwest-jersey-athletic-conference
+UID:ds:2791:7809365@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T160000
 DTEND;TZID=America/New_York:20270115T180000
@@ -3843,7 +3852,7 @@ SUMMARY:Parsippany High School at TBD (Junior Varsity Boys Boys Basketbal
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7809697@northwest-jersey-athletic-conference
+UID:ds:2790:7777287@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
@@ -3870,7 +3879,7 @@ SUMMARY:Wallkill Valley High School at Parsippany High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7561532@northwest-jersey-athletic-conference
+UID:ds:2790:7809725@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
@@ -3951,7 +3960,7 @@ SUMMARY:Morris Catholic High School at Parsippany High School (Freshman B
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7809810@northwest-jersey-athletic-conference
+UID:ds:2790:7809809@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
 DTEND;TZID=America/New_York:20270122T180000
@@ -4355,7 +4364,7 @@ SUMMARY:Parsippany High School at Parsippany High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7578501@northwest-jersey-athletic-conference
+UID:ds:2791:7810155@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T210000
@@ -5228,7 +5237,7 @@ SUMMARY:Boonton High School vs Parsippany High School (Varsity Girls Soft
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_9964_20270413t200000zapi.veracross.co
+UID:ics:MorristownBeardSchool:event_9963_20270413t200000zapi.veracross.co
  m@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270413T160000
@@ -5372,13 +5381,13 @@ SUMMARY:Parsippany High School at Butler High School (Varsity Girls Softb
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7824905@northwest-jersey-athletic-conference
+UID:ds:2694:7824905@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270519T160000
 DTEND;TZID=America/New_York:20270519T180000
-SUMMARY:Parsippany High School at Lenape Valley High School (Varsity Girl
+SUMMARY:Lenape Valley High School vs Parsippany High School (Varsity Girl
  s Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2748:7772918@northwest-jersey-athletic-conference

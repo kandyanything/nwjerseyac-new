@@ -24,13 +24,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2748:7835517@northwest-jersey-athletic-conference
+UID:ds:2694:7835517@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T110000
-SUMMARY:Morristown High School at Lenape Valley High School (Varsity Girl
+SUMMARY:Lenape Valley High School vs Morristown High School (Varsity Girl
  s Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
+DESCRIPTION:Varsity Girls Girls Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2674:7648850@northwest-jersey-athletic-conference
@@ -58,6 +58,15 @@ DTEND;TZID=America/New_York:20261228T110000
 SUMMARY:Morristown High School at Parsippany High School (Varsity Girls G
  irls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2694:7700022@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T190000
+SUMMARY:Lenape Valley High School at Morristown High School (Varsity Girl
+ s Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2748:7700022@northwest-jersey-athletic-conference
