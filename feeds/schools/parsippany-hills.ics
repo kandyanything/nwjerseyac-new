@@ -1130,15 +1130,6 @@ SUMMARY:West Morris Mendham at Parsippany Hills High School (Varsity Girl
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7446517@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260922T160000
-DTEND;TZID=America/New_York:20260922T180000
-SUMMARY:Chatham High School at Parsippany Hills High School (Varsity Girl
- s Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2564:7424103@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T160000
@@ -1146,6 +1137,15 @@ DTEND;TZID=America/New_York:20260922T180000
 SUMMARY:Chatham High School vs Parsippany Hills High School (Freshman Gir
  ls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7446517@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260922T160000
+DTEND;TZID=America/New_York:20260922T180000
+SUMMARY:Chatham High School at Parsippany Hills High School (Varsity Girl
+ s Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7505157@northwest-jersey-athletic-conference
@@ -2538,7 +2538,7 @@ SUMMARY:Morris Catholic High School vs Parsippany Hills High School (Vars
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7767093@northwest-jersey-athletic-conference
+UID:ds:2791:7807347@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T200000
 DTEND;TZID=America/New_York:20261202T220000
@@ -2592,7 +2592,7 @@ SUMMARY:Parsippany Hills High School at Madison High School (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7807451@northwest-jersey-athletic-conference
+UID:ds:2791:7807456@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T173000
 DTEND;TZID=America/New_York:20261207T193000
@@ -2646,15 +2646,6 @@ SUMMARY:Parsippany Hills High School vs Mount Olive High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7807557@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T160000
-DTEND;TZID=America/New_York:20261209T180000
-SUMMARY:Parsippany Hills High School at Parsippany High School (Varsity G
- irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2791:7801717@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -2662,6 +2653,15 @@ DTEND;TZID=America/New_York:20261209T180000
 SUMMARY:Parsippany Hills High School vs Fair Lawn High School (Freshman B
  oys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2791:7807557@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T160000
+DTEND;TZID=America/New_York:20261209T180000
+SUMMARY:Parsippany Hills High School at Parsippany High School (Varsity G
+ irls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2791:7801764@northwest-jersey-athletic-conference
@@ -2691,22 +2691,22 @@ SUMMARY:Parsippany Hills High School at Madison High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7765931@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T190000
-DTEND;TZID=America/New_York:20261210T210000
-SUMMARY:Hanover Park High School at Parsippany Hills High School (Var-JV 
- Girls Girls Swimming)
-DESCRIPTION:Var-JV Girls Girls Swimming - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2642:7807671@northwest-jersey-athletic-conference
+UID:ds:2642:7652852@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Hanover Park High School at Parsippany Hills High School (Varsity
   Coed Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2642:7807673@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T210000
+SUMMARY:Hanover Park High School at Parsippany Hills High School (Var-JV 
+ Girls Girls Swimming)
+DESCRIPTION:Var-JV Girls Girls Swimming - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2791:7807671@northwest-jersey-athletic-conference
@@ -3402,7 +3402,7 @@ SUMMARY:Parsippany Hills High School vs Bernards High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7755033@northwest-jersey-athletic-conference
+UID:ds:2791:7808804@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T190000
@@ -3483,7 +3483,7 @@ SUMMARY:Parsippany Hills High School at Pope John XXIII High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7808929@northwest-jersey-athletic-conference
+UID:ds:2791:7457376@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T210000
@@ -3510,7 +3510,7 @@ SUMMARY:Parsippany Hills High School vs Livingston High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7803052@northwest-jersey-athletic-conference
+UID:ds:2791:7647425@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T113000
@@ -3519,7 +3519,7 @@ SUMMARY:Parsippany Hills High School at Passaic County Technical Institut
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7808995@northwest-jersey-athletic-conference
+UID:ds:2791:7808994@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T201500
 DTEND;TZID=America/New_York:20270109T221500
@@ -3564,7 +3564,7 @@ SUMMARY:Parsippany Hills High School at Parsippany High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2674:7569979@northwest-jersey-athletic-conference
+UID:ds:2674:7809063@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
@@ -3861,7 +3861,7 @@ SUMMARY:Mount Olive High School at Parsippany Hills High School (Freshman
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7809655@northwest-jersey-athletic-conference
+UID:ds:2791:7578470@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
@@ -3942,7 +3942,7 @@ SUMMARY:Newton High School vs Parsippany Hills High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2761:7809746@northwest-jersey-athletic-conference
+UID:ds:2761:7659829@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T160000
 DTEND;TZID=America/New_York:20270121T180000
@@ -4023,7 +4023,7 @@ SUMMARY:Morris Hills High School vs Parsippany Hills High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7777288@northwest-jersey-athletic-conference
+UID:ds:2791:7819732@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T173000
 DTEND;TZID=America/New_York:20270122T193000
@@ -4077,7 +4077,7 @@ SUMMARY:Parsippany Hills High School at Parsippany High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7789156@northwest-jersey-athletic-conference
+UID:ds:2791:7778546@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T200000
@@ -4113,7 +4113,7 @@ SUMMARY:Parsippany Hills High School at Morristown High School (Varsity C
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7809980@northwest-jersey-athletic-conference
+UID:ds:2791:7578499@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
