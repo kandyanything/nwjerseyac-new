@@ -1,0 +1,17 @@
+/* NJAC adapter for the sponsor slots (css/partners.css came from the Platinum template).
+   Maps the variables partners.css expects onto the NJAC look. */
+:root {
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+  --f-display: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  --f-cond: 'Oswald', 'Arial Narrow', Arial, sans-serif;
+  --f-body: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --r-lg: 12px;
+}
+/* top banner sits on a light band between the menu and the page */
+.pp-slot--top { background: var(--bg, #f5f7fb); border-bottom: 1px solid var(--line, #e4e8f0); }
+.pp-slot--top .pp-frame { box-shadow: 0 10px 30px rgba(11, 26, 58, .22); border-color: rgba(11, 26, 58, .12); }
+/* right-hand box beside Today at a Glance */
+.today-body { margin-top: 4px; }
+.today-body > .today-panel { min-width: 0; }
+.pp-slot--right .pp-frame { box-shadow: 0 10px 30px rgba(11, 26, 58, .22); }
