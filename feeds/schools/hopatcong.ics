@@ -594,15 +594,6 @@ SUMMARY:Hopatcong High School at North Warren (Varsity Coed Coed Cheerlea
 DESCRIPTION:Varsity Coed Coed Cheerleading - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7509533@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T154500
-DTEND;TZID=America/New_York:20260921T174500
-SUMMARY:Hopatcong High School at Wallkill Valley High School (Junior Vars
- ity Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7504574@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260921T154500
@@ -610,6 +601,15 @@ DTEND;TZID=America/New_York:20260921T174500
 SUMMARY:Hopatcong High School vs Wallkill Valley High School (Varsity Gir
  ls Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7509533@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260921T154500
+DTEND;TZID=America/New_York:20260921T174500
+SUMMARY:Hopatcong High School at Wallkill Valley High School (Junior Vars
+ ity Girls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7544887@northwest-jersey-athletic-conference
@@ -1337,7 +1337,7 @@ SUMMARY:Hopatcong High School at Hunterdon Central Regional High (Varsity
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807354@northwest-jersey-athletic-conference
+UID:ds:2661:7690894@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T151500
 DTEND;TZID=America/New_York:20261203T171500
@@ -1346,7 +1346,7 @@ SUMMARY:Hopatcong High School vs Jefferson Township High School (Varsity
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807398@northwest-jersey-athletic-conference
+UID:ds:2661:7807397@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T120000
@@ -1391,7 +1391,7 @@ SUMMARY:Sussex County Tech High School vs Hopatcong High School (Varsity
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807463@northwest-jersey-athletic-conference
+UID:ds:2661:7702667@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T150000
 DTEND;TZID=America/New_York:20261208T170000
@@ -1409,15 +1409,6 @@ SUMMARY:Sparta High School at Hopatcong High School (Varsity Boys Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7538872@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T180000
-SUMMARY:Hopatcong High School vs Roxbury High School (Varsity Boys Boys B
- asketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7538873@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
@@ -1427,7 +1418,16 @@ SUMMARY:Hopatcong High School vs Roxbury High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7702671@northwest-jersey-athletic-conference
+UID:ds:2661:7538872@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Hopatcong High School vs Roxbury High School (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7807547@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T150000
 DTEND;TZID=America/New_York:20261209T170000
@@ -1436,7 +1436,7 @@ SUMMARY:Hopatcong High School at Vernon Township High School (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7703829@northwest-jersey-athletic-conference
+UID:ds:2661:7782763@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T174500
 DTEND;TZID=America/New_York:20261209T194500
@@ -1454,7 +1454,7 @@ SUMMARY:Mount Olive High School vs Hopatcong High School (Freshman Boys B
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7537440@northwest-jersey-athletic-conference
+UID:ds:2661:7807613@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
 DTEND;TZID=America/New_York:20261210T180000
@@ -1661,7 +1661,7 @@ SUMMARY:Hopatcong High School vs Warren County Tech High (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7622930@northwest-jersey-athletic-conference
+UID:ds:2661:7802256@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T110000
@@ -1758,7 +1758,7 @@ SUMMARY:Hopatcong High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 8:16 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7808346@northwest-jersey-athletic-conference
+UID:ds:2661:7670200@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T180000
@@ -1799,7 +1799,7 @@ SUMMARY:Hopatcong High School vs TBD (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7670202@northwest-jersey-athletic-conference
+UID:ds:2661:7670203@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T160000
 DTEND;TZID=America/New_York:20261228T180000
@@ -1823,7 +1823,7 @@ SUMMARY:Hopatcong High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:06 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7808401@northwest-jersey-athletic-conference
+UID:ds:2661:7670204@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T180000
@@ -2360,7 +2360,7 @@ SUMMARY:Hopatcong High School vs Newton High School (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7809631@northwest-jersey-athletic-conference
+UID:ds:2661:7702697@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T150000
 DTEND;TZID=America/New_York:20270120T170000
@@ -2387,7 +2387,7 @@ SUMMARY:Hopatcong High School at Parsippany High School (Varsity Coed Coe
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7667563@northwest-jersey-athletic-conference
+UID:ds:2790:7809759@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
@@ -2396,7 +2396,7 @@ SUMMARY:Parsippany High School vs Hopatcong High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7809771@northwest-jersey-athletic-conference
+UID:ds:2661:7776668@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T200000
@@ -2441,15 +2441,6 @@ SUMMARY:Hopatcong High School at Kittatinny High School (Junior Varsity G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7457432@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T190000
-DTEND;TZID=America/New_York:20270122T210000
-SUMMARY:Hopatcong High School vs Vernon Township High School (Varsity Boy
- s Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7457694@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
@@ -2457,6 +2448,15 @@ DTEND;TZID=America/New_York:20270122T210000
 SUMMARY:Hopatcong High School at Kittatinny High School (Varsity Girls Gi
  rls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7457432@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T210000
+SUMMARY:Hopatcong High School vs Vernon Township High School (Varsity Boy
+ s Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7822868@northwest-jersey-athletic-conference
@@ -2824,6 +2824,15 @@ DTEND;TZID=America/New_York:20270216T210000
 SUMMARY:Hopatcong High School at Jefferson Township High School (Varsity 
  Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7844816@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T160000
+DTEND;TZID=America/New_York:20270217T180000
+SUMMARY:Hopatcong High School at Academy of Saint Elizabeth (Varsity Girl
+ s Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7665570@northwest-jersey-athletic-conference
