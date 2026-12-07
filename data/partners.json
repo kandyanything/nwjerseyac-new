@@ -1,0 +1,68 @@
+{
+  "_help": "Ad slots. 'top' = premium banner under the header on every page (up to 3, rotates). 'right' = the right-hand box beside the home page schedule. Each ad links to its url in a new tab. Give an ad a 'logo' image file to replace its built-in wordmark ('logoMobile' = optional compact version for phones), or an 'image' (jpg/png/gif/webp) or 'video' (mp4) to use a finished banner instead of the built design. 'fx' picks the moving background: pins, ribbons, wrap, smile or none. Set 'active': false to pause an ad without deleting it.",
+  "rotateSeconds": 7,
+  "utm": { "source": "njac", "medium": "sponsor" },
+  "top": [
+    {
+      "id": "shop-morris-county",
+      "active": true,
+      "advertiser": "Shop Morris County",
+      "url": "https://shopmorriscounty.com/",
+      "logo": "",
+      "wordmark": { "above": "Shop", "main": "Morris County" },
+      "eyebrow": "Local · 39 towns",
+      "headline": "Discover Morris County",
+      "sub": "Events, restaurants, shopping and things to do across all 39 towns.",
+      "cta": "Explore",
+      "theme": { "from": "#0b3a40", "to": "#127a74", "accent": "#ffc845", "ink": "#ffffff" },
+      "fx": "pins"
+    },
+    {
+      "id": "alliance-dance-studio",
+      "active": true,
+      "advertiser": "Alliance Dance Studio",
+      "url": "https://www.alliancedancestudio.com/",
+      "logo": "",
+      "wordmark": { "main": "Alliance", "below": "Dance Studio" },
+      "eyebrow": "Randolph, NJ",
+      "headline": "A studio for the dancers",
+      "sub": "Classes for every age and level. Registration is open.",
+      "cta": "Register",
+      "theme": { "from": "#1c0c18", "to": "#9b1d55", "accent": "#ff9fc6", "ink": "#ffffff" },
+      "fx": "ribbons"
+    },
+    {
+      "id": "almost-retired-guys",
+      "active": true,
+      "advertiser": "Almost Retired Guys",
+      "url": "https://almostretiredguys.com/",
+      "logo": "images/partners/almost-retired-guys.svg",
+      "logoMobile": "images/partners/almost-retired-guys-monogram.svg",
+      "logoPlate": "none",
+      "eyebrow": "Shrink wrap & marine · Rockaway, NJ",
+      "headline": "If you can think it, we can <em>shrink</em> it",
+      "sub": "Boat shrink wrap, winterizing and power washing. Call Mike: 973-229-8431.",
+      "cta": "Get a quote",
+      "theme": { "from": "#2a0650", "to": "#5b1a99", "accent": "#ffb238", "ink": "#ffffff" },
+      "fx": "wrap"
+    }
+  ],
+  "right": [
+    {
+      "id": "thrive-orthodontics",
+      "active": true,
+      "advertiser": "Thrive Orthodontics & Pediatric Dentistry",
+      "url": "https://www.thriveorthodontics.com/",
+      "logo": "",
+      "wordmark": { "main": "thrive", "below": "Orthodontics & Pediatric Dentistry" },
+      "eyebrow": "Invisalign · Braces · Kids' dentistry",
+      "headline": "Smiles built to last a lifetime",
+      "badge": "Lifetime Smile Guarantee",
+      "sub": "Kinnelon · West Milford · Montvale · Vernon",
+      "phone": "973-838-7888",
+      "cta": "Book a free consult",
+      "theme": { "from": "#06363f", "to": "#0f8f8a", "accent": "#9ff0d8", "ink": "#ffffff" },
+      "fx": "smile"
+    }
+  ]
+}

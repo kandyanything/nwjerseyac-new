@@ -37,6 +37,9 @@
     <link rel="stylesheet" href="css/redesign-sections.css">
     <script>document.documentElement.className += ' js-reveal';</script>
     <script src="js/redesign-intro.js"></script>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="css/partners.css">
+    <link rel="stylesheet" href="css/partners-njac.css">
 </head>
 <body>
 
@@ -121,6 +124,8 @@
             </ul>
         </div>
     </nav>
+
+    <section data-partner-slot="top"></section>
 
     <section class="hero">
         <div class="wrap hero-inner">
@@ -322,7 +327,10 @@
             </div>
             <p class="today-lede"></p>
             <div class="today-days" role="tablist" aria-label="Upcoming days"></div>
-            <div class="today-panel"></div>
+            <div class="sched-body today-body">
+                <div class="today-panel"></div>
+                <aside data-partner-slot="right"></aside>
+            </div>
         </div>
     </section>
     <section class="band band--navy njac-vision" id="njac-vision" data-limit="7">
@@ -503,5 +511,6 @@
     <script>window.poConf={logo:'images/njac-logo.png'};</script>
     <script src="js/pink-october.js"></script>
     <script src="js/redesign-social.js"></script>
+    <script src="js/partners.js"></script>
 </body>
 </html>
