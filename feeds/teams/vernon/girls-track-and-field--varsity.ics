@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2674:7846434@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270408T160000
+DTEND;TZID=America/New_York:20270408T180000
+SUMMARY:Jefferson Township High School at Vernon Township High School (Va
+ rsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2649:7741318@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270415T160000
@@ -31,5 +40,23 @@ DTEND;TZID=America/New_York:20270415T180000
 SUMMARY:High Point High School vs Vernon Township High School (Varsity Gi
  rls Girls Track and Field)
 DESCRIPTION:Varsity Girls Girls Track and Field - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7846490@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270521T160000
+DTEND;TZID=America/New_York:20270521T180000
+SUMMARY:Jefferson Township High School at Vernon Township High School (Va
+ rsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7846497@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270522T090000
+DTEND;TZID=America/New_York:20270522T110000
+SUMMARY:Jefferson Township High School at Vernon Township High School (Va
+ rsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Away - 9:00 AM
 END:VEVENT
 END:VCALENDAR
