@@ -635,6 +635,14 @@ SUMMARY:Sparta High School at TBD (Varsity Boys Boys Cross Country)
 DESCRIPTION:Varsity Boys Boys Cross Country - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2881:7496620@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T160000
+DTEND;TZID=America/New_York:20260909T180000
+SUMMARY:Sparta High School at TBD (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2881:7496267@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T160000
@@ -642,14 +650,6 @@ DTEND;TZID=America/New_York:20260909T180000
 SUMMARY:Sparta High School at Mount Olive High School (Junior Varsity Gir
  ls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2881:7496620@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T160000
-DTEND;TZID=America/New_York:20260909T180000
-SUMMARY:Sparta High School at TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2838:7460288@northwest-jersey-athletic-conference
@@ -1176,15 +1176,6 @@ SUMMARY:Sparta High School vs West Essex High School (Freshman Boys Footb
 DESCRIPTION:Freshman Boys Football - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7461855@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260919T100000
-DTEND;TZID=America/New_York:20260919T120000
-SUMMARY:Sparta High School at Immaculate Heart Academy (Varsity Girls Gir
- ls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2881:7463041@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260919T100000
@@ -1192,6 +1183,15 @@ DTEND;TZID=America/New_York:20260919T120000
 SUMMARY:Sparta High School vs West Essex High School (Junior Varsity Boys
   Football)
 DESCRIPTION:Junior Varsity Boys Football - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2881:7461855@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T100000
+DTEND;TZID=America/New_York:20260919T120000
+SUMMARY:Sparta High School at Immaculate Heart Academy (Varsity Girls Gir
+ ls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2674:7454762@northwest-jersey-athletic-conference
@@ -3226,7 +3226,7 @@ SUMMARY:Randolph High School vs Sparta High School (Varsity Boys Boys Ice
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7807463@northwest-jersey-athletic-conference
+UID:ds:2661:7702667@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T150000
 DTEND;TZID=America/New_York:20261208T170000
@@ -3957,7 +3957,7 @@ SUMMARY:Sparta High School at Hackettstown High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7534314@northwest-jersey-athletic-conference
+UID:ds:2791:7808301@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T210000
@@ -3973,6 +3973,15 @@ DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Sparta High School vs Hillsborough Athletics (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2881:7847958@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T103000
+DTEND;TZID=America/New_York:20261223T123000
+SUMMARY:Sparta High School vs West Milford High School (Varsity Coed Unif
+ ied Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7808349@northwest-jersey-athletic-conference
@@ -4297,7 +4306,7 @@ SUMMARY:Montville High School at Sparta High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7457549@northwest-jersey-athletic-conference
+UID:ds:2816:7808708@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -4369,7 +4378,7 @@ SUMMARY:Sparta High School at Chatham High School (Varsity Boys Boys Wres
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7808878@northwest-jersey-athletic-conference
+UID:ds:2816:7686444@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
@@ -4659,7 +4668,7 @@ SUMMARY:Chatham High School vs Sparta High School (Junior Varsity Girls G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7535214@northwest-jersey-athletic-conference
+UID:ds:2564:7534597@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -4983,7 +4992,7 @@ SUMMARY:Sparta High School at Roxbury High School (Varsity Boys Boys Wres
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7693773@northwest-jersey-athletic-conference
+UID:ds:2881:7809630@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T130000
 DTEND;TZID=America/New_York:20270120T150000
@@ -5001,7 +5010,7 @@ SUMMARY:Hopatcong High School at Sparta High School (Varsity Coed Coed Bo
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7702697@northwest-jersey-athletic-conference
+UID:ds:2881:7809631@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T150000
 DTEND;TZID=America/New_York:20270120T170000
@@ -5037,15 +5046,6 @@ SUMMARY:Pequannock High School vs Sparta High School (Unified Coed Basket
 DESCRIPTION:Unified Coed Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7767765@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270120T160000
-DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Sparta High School at Pequannock High School (Varsity Coed Unifie
- d Sports Basketball)
-DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2881:7809638@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
@@ -5053,6 +5053,15 @@ DTEND;TZID=America/New_York:20270120T180000
 SUMMARY:Sparta High School at Morris Knolls High School (Varsity Girls Gi
  rls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2881:7809663@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T160000
+DTEND;TZID=America/New_York:20270120T180000
+SUMMARY:Sparta High School at Pequannock High School (Varsity Coed Unifie
+ d Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101647334@northwest-jersey-athletic-conference
@@ -5082,7 +5091,7 @@ SUMMARY:Newton High School vs Sparta High School (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7809709@northwest-jersey-athletic-conference
+UID:ds:2881:7570026@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T203000
@@ -5154,15 +5163,6 @@ SUMMARY:Sparta High School vs Vernon Township High School (Middle School
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7809755@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T160000
-DTEND;TZID=America/New_York:20270121T180000
-SUMMARY:Sparta High School at Vernon Township High School (Middle School 
- Girls Girls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2881:7547264@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T160000
@@ -5170,6 +5170,15 @@ DTEND;TZID=America/New_York:20270121T180000
 SUMMARY:Sparta High School vs Glen Meadow Middle School (Middle School Bo
  ys Boys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2881:7809755@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T160000
+DTEND;TZID=America/New_York:20270121T180000
+SUMMARY:Sparta High School at Vernon Township High School (Middle School 
+ Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2686:7809766@northwest-jersey-athletic-conference
@@ -5190,15 +5199,6 @@ SUMMARY:Kittatinny High School vs Sparta High School (Varsity Boys Boys W
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7597968@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T190000
-DTEND;TZID=America/New_York:20270121T210000
-SUMMARY:Sparta High School at Park Regional (WP/HP) (Varsity Boys Boys Sw
- imming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2881:7809782@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
@@ -5206,6 +5206,15 @@ DTEND;TZID=America/New_York:20270121T210000
 SUMMARY:Sparta High School at Park Regional (WP/HP) (Varsity Girls Girls 
  Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2881:7597968@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T210000
+SUMMARY:Sparta High School at Park Regional (WP/HP) (Varsity Boys Boys Sw
+ imming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2881:7692458@northwest-jersey-athletic-conference
@@ -5342,7 +5351,7 @@ SUMMARY:Montville High School vs Sparta High School (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7810044@northwest-jersey-athletic-conference
+UID:ds:2816:7457564@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T210000
@@ -5378,7 +5387,7 @@ SUMMARY:Newton High School at Sparta High School (Varsity Boys Boys Bowli
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7810109@northwest-jersey-athletic-conference
+UID:ds:2816:7777163@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
@@ -5504,7 +5513,7 @@ SUMMARY:Sparta High School vs Vernon Township High School (Middle School
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7810191@northwest-jersey-athletic-conference
+UID:ds:2881:7810190@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
 DTEND;TZID=America/New_York:20270130T103000
@@ -5522,7 +5531,7 @@ SUMMARY:Sparta High School at Vernon Township High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7570040@northwest-jersey-athletic-conference
+UID:ds:2881:7810204@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T091500
 DTEND;TZID=America/New_York:20270130T111500
@@ -7587,6 +7596,15 @@ SUMMARY:Sparta High School vs Mountain Lakes High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106069838@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T160000
+DTEND;TZID=America/New_York:20270427T180000
+SUMMARY:Mount Olive High School at Sparta High School (Varsity Girls Flag
+  Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105909402@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
@@ -7621,15 +7639,6 @@ SUMMARY:Sparta High School at Delbarton School (Varsity Boys Boys Volleyb
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2881:7823620@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270427T160000
-DTEND;TZID=America/New_York:20270427T180000
-SUMMARY:Sparta High School vs Mount Olive High School (Varsity Girls Flag
-  Football)
-DESCRIPTION:Varsity Girls Flag Football - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2881:7823815@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
@@ -7637,6 +7646,15 @@ DTEND;TZID=America/New_York:20270427T180000
 SUMMARY:Sparta High School at West Morris Central (Junior Varsity Boys Ba
  seball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106069858@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T173000
+DTEND;TZID=America/New_York:20270427T193000
+SUMMARY:Mount Olive High School at Sparta High School (Junior Varsity Gir
+ ls Flag Football)
+DESCRIPTION:Junior Varsity Girls Flag Football - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2881:7823788@northwest-jersey-athletic-conference
@@ -7655,15 +7673,6 @@ DTEND;TZID=America/New_York:20270427T193000
 SUMMARY:Sparta High School at Delbarton School (Junior Varsity Boys Boys 
  Volleyball)
 DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2881:7846796@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270427T173000
-DTEND;TZID=America/New_York:20270427T193000
-SUMMARY:Sparta High School vs Mount Olive High School (Junior Varsity Gir
- ls Flag Football)
-DESCRIPTION:Junior Varsity Girls Flag Football - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105909504@northwest-jersey-athletic-conference

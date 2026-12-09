@@ -69,16 +69,6 @@ SUMMARY:Pequannock High School vs Morristown Beard School (Varsity Boys B
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_11045_20270405t200000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T160000
-DTEND;TZID=America/New_York:20270405T180000
-SUMMARY:Morristown Beard School at Pequannock High School (Varsity Baseba
- ll)
-DESCRIPTION:Varsity Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_11087_20270405t200000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -87,6 +77,16 @@ DTEND;TZID=America/New_York:20270405T180000
 SUMMARY:Morristown Beard School vs Pequannock High School (Junior Varsity
   Baseball)
 DESCRIPTION:Junior Varsity Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_11045_20270405t200000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T160000
+DTEND;TZID=America/New_York:20270405T180000
+SUMMARY:Morristown Beard School at Pequannock High School (Varsity Baseba
+ ll)
+DESCRIPTION:Varsity Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103409816@northwest-jersey-athletic-conference
@@ -305,21 +305,21 @@ SUMMARY:Kinnelon High School at Pequannock High School (Varsity Boys Base
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7847238@northwest-jersey-athletic-conference
+UID:arb:106069508@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270520T160000
 DTEND;TZID=America/New_York:20270520T180000
-SUMMARY:Mountain Lakes High School vs Pequannock High School (Varsity Boy
- s Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+SUMMARY:Pequannock High School at Mountain Lakes High School (Junior Vars
+ ity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7847337@northwest-jersey-athletic-conference
+UID:arb:106069472@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270520T160000
 DTEND;TZID=America/New_York:20270520T180000
-SUMMARY:Mountain Lakes High School vs Pequannock High School (Junior Vars
- ity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
+SUMMARY:Pequannock High School at Mountain Lakes High School (Varsity Boy
+ s Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 END:VCALENDAR
