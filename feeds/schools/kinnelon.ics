@@ -275,15 +275,6 @@ SUMMARY:Hanover Park High School at Kinnelon High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7604486@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260902T160000
-DTEND;TZID=America/New_York:20260902T180000
-SUMMARY:Hanover Park High School at Kinnelon High School (Varsity Boys Bo
- ys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2642:7455678@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260902T160000
@@ -291,6 +282,15 @@ DTEND;TZID=America/New_York:20260902T180000
 SUMMARY:Hanover Park High School vs Kinnelon High School (Varsity Girls G
  irls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2642:7604486@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260902T160000
+DTEND;TZID=America/New_York:20260902T180000
+SUMMARY:Hanover Park High School at Kinnelon High School (Varsity Boys Bo
+ ys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_8079_20260902t200000zapi.veracross.co
@@ -402,15 +402,6 @@ SUMMARY:Pequannock High School vs Kinnelon High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7437554@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260904T190000
-DTEND;TZID=America/New_York:20260904T210000
-SUMMARY:Hanover Park High School vs Kinnelon High School (Varsity Boys Fo
- otball)
-DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2642:7567671@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260904T190000
@@ -418,6 +409,15 @@ DTEND;TZID=America/New_York:20260904T210000
 SUMMARY:Hanover Park High School vs Kinnelon High School (Varsity Coed Co
  ed Cheerleading)
 DESCRIPTION:Varsity Coed Coed Cheerleading - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2642:7437554@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260904T190000
+DTEND;TZID=America/New_York:20260904T210000
+SUMMARY:Hanover Park High School vs Kinnelon High School (Varsity Boys Fo
+ otball)
+DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103616590@northwest-jersey-athletic-conference
@@ -2258,7 +2258,7 @@ SUMMARY:Chatham High School at Kinnelon High School (Varsity Coed Coed Bo
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7807360@northwest-jersey-athletic-conference
+UID:ds:2685:7636516@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T160000
 DTEND;TZID=America/New_York:20261203T180000
@@ -2285,15 +2285,6 @@ SUMMARY:Kinnelon High School at Somerville High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7782631@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261204T150000
-DTEND;TZID=America/New_York:20261204T170000
-SUMMARY:Kinnelon High School at Somerville High School (Varsity Girls Gir
- ls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2685:7677296@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T150000
@@ -2303,7 +2294,16 @@ SUMMARY:Kinnelon High School at Somerville High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7636432@northwest-jersey-athletic-conference
+UID:ds:2685:7782631@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261204T150000
+DTEND;TZID=America/New_York:20261204T170000
+SUMMARY:Kinnelon High School at Somerville High School (Varsity Girls Gir
+ ls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7807377@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T160000
 DTEND;TZID=America/New_York:20261204T180000
@@ -3016,7 +3016,7 @@ SUMMARY:Kinnelon High School vs West Essex High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7656301@northwest-jersey-athletic-conference
+UID:ds:2685:7808213@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
@@ -3061,7 +3061,7 @@ SUMMARY:West Morris Mendham vs Kinnelon High School (Varsity Coed Coed Sw
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7808243@northwest-jersey-athletic-conference
+UID:ds:2685:7732584@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T193000
 DTEND;TZID=America/New_York:20261221T213000
@@ -3079,16 +3079,7 @@ SUMMARY:Kinnelon High School at West Morris Mendham (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7683570@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T160000
-DTEND;TZID=America/New_York:20261222T180000
-SUMMARY:Kinnelon High School at Central Middle School (Middle School Boys
-  Boys Basketball)
-DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2685:7808253@northwest-jersey-athletic-conference
+UID:ds:2685:7542364@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
@@ -3104,6 +3095,15 @@ DTEND;TZID=America/New_York:20261222T180000
 SUMMARY:Kinnelon High School at Brooklawn Middle School (Middle School Co
  ed Coed Wrestling)
 DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7808263@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T160000
+DTEND;TZID=America/New_York:20261222T180000
+SUMMARY:Kinnelon High School at Central Middle School (Middle School Boys
+  Boys Basketball)
+DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7683508@northwest-jersey-athletic-conference
@@ -3133,7 +3133,7 @@ SUMMARY:Kinnelon High School at Morris Hills High School (Var-JV Boys Boy
 DESCRIPTION:Var-JV Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7542404@northwest-jersey-athletic-conference
+UID:ds:2685:7808284@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -3178,7 +3178,7 @@ SUMMARY:Kinnelon High School vs Ridgewood High School (Junior Varsity Coe
 DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7787859@northwest-jersey-athletic-conference
+UID:ds:2685:7647454@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T133000
@@ -3196,7 +3196,7 @@ SUMMARY:Kinnelon High School at Cedar Grove High School (Var-JV Boys Boys
 DESCRIPTION:Var-JV Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7808496@northwest-jersey-athletic-conference
+UID:ds:2685:7689505@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T110000
@@ -3268,7 +3268,7 @@ SUMMARY:West Morris Central vs Kinnelon High School (Varsity Boys Boys Ic
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7808592@northwest-jersey-athletic-conference
+UID:ds:2685:7705858@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T203000
 DTEND;TZID=America/New_York:20270104T223000
@@ -3313,15 +3313,6 @@ SUMMARY:Kinnelon High School vs Madison High School (Varsity Coed Coed Bo
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7808615@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T160000
-DTEND;TZID=America/New_York:20270105T180000
-SUMMARY:Kinnelon High School vs Central Middle School (Middle School Coed
-  Coed Wrestling)
-DESCRIPTION:Middle School Coed Coed Wrestling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2685:7683533@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
@@ -3338,6 +3329,15 @@ DTEND;TZID=America/New_York:20270105T180000
 SUMMARY:Kinnelon High School at East Hanover Middle School (Middle School
   Boys Boys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7808615@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T180000
+SUMMARY:Kinnelon High School vs Central Middle School (Middle School Coed
+  Coed Wrestling)
+DESCRIPTION:Middle School Coed Coed Wrestling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7539781@northwest-jersey-athletic-conference
@@ -3502,7 +3502,7 @@ SUMMARY:Kinnelon High School vs West Essex Middle School (Middle School B
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7542416@northwest-jersey-athletic-conference
+UID:ds:2685:7803004@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
@@ -3511,22 +3511,13 @@ SUMMARY:Kinnelon High School vs West Milford High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7636502@northwest-jersey-athletic-conference
+UID:ds:2685:7808872@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
 SUMMARY:Kinnelon High School at West Essex Middle School (Middle School G
  irls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2685:7808873@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T160000
-DTEND;TZID=America/New_York:20270108T180000
-SUMMARY:Kinnelon High School at East Hanover Middle School (Middle School
-  Coed Coed Wrestling)
-DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7457933@northwest-jersey-athletic-conference
@@ -3538,7 +3529,16 @@ SUMMARY:Kinnelon High School at West Morris Central (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7705892@northwest-jersey-athletic-conference
+UID:ds:2685:7636533@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Kinnelon High School at East Hanover Middle School (Middle School
+  Coed Coed Wrestling)
+DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7803019@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T164000
 DTEND;TZID=America/New_York:20270108T184000
@@ -3671,7 +3671,7 @@ SUMMARY:Kinnelon High School vs Chatham High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7636534@northwest-jersey-athletic-conference
+UID:ds:2685:7809016@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
@@ -4319,21 +4319,21 @@ SUMMARY:Kinnelon High School at Pearl R. Miller Middle School (Middle Sch
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7809778@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T183000
-DTEND;TZID=America/New_York:20270121T203000
-SUMMARY:Kinnelon High School vs Eagle Academy of Newark (Varsity Boys Boy
- s Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2685:7708874@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T183000
 DTEND;TZID=America/New_York:20270121T203000
 SUMMARY:Kinnelon High School vs TBD (Varsity Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7714150@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T183000
+DTEND;TZID=America/New_York:20270121T203000
+SUMMARY:Kinnelon High School vs Eagle Academy of Newark (Varsity Boys Boy
+ s Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7604741@northwest-jersey-athletic-conference
@@ -4516,7 +4516,7 @@ SUMMARY:Kinnelon High School vs Parsippany High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7684155@northwest-jersey-athletic-conference
+UID:ds:2685:7810105@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
@@ -4534,6 +4534,15 @@ SUMMARY:Delbarton School vs Kinnelon High School (Boys School Bowling)
 DESCRIPTION:Boys School Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2685:7851711@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T180000
+DTEND;TZID=America/New_York:20270128T200000
+SUMMARY:Kinnelon High School vs Parsippany High School (Junior Varsity Bo
+ ys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2685:7637940@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T180000
@@ -4541,15 +4550,6 @@ DTEND;TZID=America/New_York:20270128T200000
 SUMMARY:Kinnelon High School vs Parsippany High School (Var-JV Boys Boys 
  Wrestling)
 DESCRIPTION:Var-JV Boys Boys Wrestling - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2685:7842642@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T180000
-DTEND;TZID=America/New_York:20270128T200000
-SUMMARY:Kinnelon High School vs Parsippany High School (Junior Varsity Bo
- ys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7637940@northwest-jersey-athletic-conference
