@@ -512,15 +512,6 @@ SUMMARY:Hackettstown High School at Wallkill Valley High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7471850@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260910T160000
-DTEND;TZID=America/New_York:20260910T180000
-SUMMARY:Hackettstown High School vs Vernon Township High School (Varsity 
- Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2634:7471851@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T160000
@@ -528,6 +519,15 @@ DTEND;TZID=America/New_York:20260910T180000
 SUMMARY:Hackettstown High School vs Vernon Township High School (Junior V
  arsity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2634:7471850@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260910T160000
+DTEND;TZID=America/New_York:20260910T180000
+SUMMARY:Hackettstown High School vs Vernon Township High School (Varsity 
+ Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102078719@northwest-jersey-athletic-conference
@@ -1457,13 +1457,13 @@ SUMMARY:Hackettstown High School vs Kinnelon High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7570409@northwest-jersey-athletic-conference
+UID:ds:2634:7676369@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T160000
 DTEND;TZID=America/New_York:20261007T180000
-SUMMARY:Hackettstown High School at Vernon Township High School (Freshman
-  Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
+SUMMARY:Hackettstown High School vs Voorhees High School (Freshman Boys B
+ oys Soccer)
+DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7496076@northwest-jersey-athletic-conference
@@ -1475,13 +1475,13 @@ SUMMARY:Hackettstown High School vs Vernon Township High School (Varsity
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7676369@northwest-jersey-athletic-conference
+UID:ds:2634:7570409@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T160000
 DTEND;TZID=America/New_York:20261007T180000
-SUMMARY:Hackettstown High School vs Voorhees High School (Freshman Boys B
- oys Soccer)
-DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
+SUMMARY:Hackettstown High School at Vernon Township High School (Freshman
+  Girls Girls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7496365@northwest-jersey-athletic-conference
@@ -3486,7 +3486,7 @@ SUMMARY:West Morris Central at Hackettstown High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7808743@northwest-jersey-athletic-conference
+UID:ds:2634:7457929@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
@@ -3495,7 +3495,7 @@ SUMMARY:Hackettstown High School vs West Morris Central (Varsity Coed Coe
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7808753@northwest-jersey-athletic-conference
+UID:ds:2634:7457419@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T210000
@@ -3549,7 +3549,7 @@ SUMMARY:Hackettstown High School at Somerville High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7808921@northwest-jersey-athletic-conference
+UID:ds:2564:7457934@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T203000
@@ -3657,7 +3657,7 @@ SUMMARY:Hackettstown High School vs Newton High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7832509@northwest-jersey-athletic-conference
+UID:ds:2634:7794191@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T195500
 DTEND;TZID=America/New_York:20270111T215500
@@ -3900,7 +3900,16 @@ SUMMARY:Kinnelon High School vs Hackettstown High School (Varsity Coed Co
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2634:7457946@northwest-jersey-athletic-conference
+UID:ds:2634:7611956@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T160000
+DTEND;TZID=America/New_York:20270118T180000
+SUMMARY:Hackettstown High School vs Hopatcong High School (Freshman Boys 
+ Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2634:7819730@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T160000
 DTEND;TZID=America/New_York:20270118T180000
@@ -3915,15 +3924,6 @@ DTEND;TZID=America/New_York:20270118T180000
 SUMMARY:Hackettstown High School vs North Warren (Junior Varsity Girls Gi
  rls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2634:7611956@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270118T160000
-DTEND;TZID=America/New_York:20270118T180000
-SUMMARY:Hackettstown High School vs Hopatcong High School (Freshman Boys 
- Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7457647@northwest-jersey-athletic-conference
@@ -3962,15 +3962,6 @@ SUMMARY:Hackettstown High School vs Whippany Park High School (Varsity Co
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7809614@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T181500
-DTEND;TZID=America/New_York:20270119T201500
-SUMMARY:Hanover Park High School at Hackettstown High School (Var-JV Boys
-  Boys Swimming)
-DESCRIPTION:Var-JV Boys Boys Swimming - Away - 6:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2642:7809616@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T181500
@@ -3978,6 +3969,15 @@ DTEND;TZID=America/New_York:20270119T201500
 SUMMARY:Hanover Park High School at Hackettstown High School (Var-JV Girl
  s Girls Swimming)
 DESCRIPTION:Var-JV Girls Girls Swimming - Away - 6:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2642:7809614@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T181500
+DTEND;TZID=America/New_York:20270119T201500
+SUMMARY:Hanover Park High School at Hackettstown High School (Var-JV Boys
+  Boys Swimming)
+DESCRIPTION:Var-JV Boys Boys Swimming - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2940:7809616@northwest-jersey-athletic-conference
