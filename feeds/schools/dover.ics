@@ -2156,15 +2156,6 @@ SUMMARY:Dover High School at Dover Middle School (Middle School Boys Boys
 DESCRIPTION:Middle School Boys Boys Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7731348@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T160000
-DTEND;TZID=America/New_York:20261207T180000
-SUMMARY:Dover High School at Madison High School (Varsity Coed Coed Bowli
- ng)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2594:7807435@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T160000
@@ -2172,6 +2163,15 @@ DTEND;TZID=America/New_York:20261207T180000
 SUMMARY:Dover High School vs Hackettstown High School (Varsity Boys Boys 
  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7731348@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T180000
+SUMMARY:Dover High School at Madison High School (Varsity Coed Coed Bowli
+ ng)
+DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2594:7826707@northwest-jersey-athletic-conference
@@ -2237,7 +2237,7 @@ SUMMARY:Dover High School at Kinnelon High School (Middle School Coed Coe
 DESCRIPTION:Middle School Coed Coed Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7807507@northwest-jersey-athletic-conference
+UID:ds:42130:7753955@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
 DTEND;TZID=America/New_York:20261208T180000
@@ -2369,15 +2369,6 @@ SUMMARY:Dover High School at North Warren (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7663589@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T150000
-DTEND;TZID=America/New_York:20261211T170000
-SUMMARY:Dover High School vs Arthur L Johnson High School (Junior Varsity
-  Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2594:7703911@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T150000
@@ -2387,7 +2378,16 @@ SUMMARY:Dover High School at Dover Middle School (Junior Varsity Coed Coe
 DESCRIPTION:Junior Varsity Coed Coed Wrestling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7677435@northwest-jersey-athletic-conference
+UID:ds:2594:7663589@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T150000
+DTEND;TZID=America/New_York:20261211T170000
+SUMMARY:Dover High School vs Arthur L Johnson High School (Junior Varsity
+  Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7787167@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T160000
 DTEND;TZID=America/New_York:20261211T180000
@@ -2431,7 +2431,7 @@ SUMMARY:Dover High School at Roxbury High School (Freshman Boys Boys Bask
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7807742@northwest-jersey-athletic-conference
+UID:ds:2594:7554780@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T113000
 DTEND;TZID=America/New_York:20261212T133000
@@ -2502,13 +2502,22 @@ SUMMARY:Dover High School at TBD (Varsity Boys Boys Indoor Track)
 DESCRIPTION:Varsity Boys Boys Indoor Track - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7528137@northwest-jersey-athletic-conference
+UID:ds:2594:7807887@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T200000
 SUMMARY:Dover High School at Parsippany Hills High School (Varsity Girls 
  Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7769779@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T160000
+DTEND;TZID=America/New_York:20261216T180000
+SUMMARY:Dover High School at Dover Middle School (Middle School Girls Gir
+ ls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2594:7807930@northwest-jersey-athletic-conference
@@ -2527,15 +2536,6 @@ DTEND;TZID=America/New_York:20261216T180000
 SUMMARY:Dover High School at Mountain Lakes High School (Middle School Bo
  ys Boys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2594:7769779@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261216T160000
-DTEND;TZID=America/New_York:20261216T180000
-SUMMARY:Dover High School at Dover Middle School (Middle School Girls Gir
- ls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2594:7655056@northwest-jersey-athletic-conference
@@ -2681,7 +2681,7 @@ SUMMARY:Dover High School vs North Hunterdon High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7808207@northwest-jersey-athletic-conference
+UID:ds:2594:7582838@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
@@ -3541,15 +3541,6 @@ SUMMARY:Pequannock High School vs Dover High School (Varsity Boys Boys Wr
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7754769@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T153000
-DTEND;TZID=America/New_York:20270119T173000
-SUMMARY:Dover High School vs Morristown High School (Varsity Coed Coed Bo
- wling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2594:7773680@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T153000
@@ -3557,6 +3548,15 @@ DTEND;TZID=America/New_York:20270119T173000
 SUMMARY:Dover High School vs West Morris Central (Varsity Coed Unified Sp
  orts Basketball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7809560@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T153000
+DTEND;TZID=America/New_York:20270119T173000
+SUMMARY:Dover High School vs Morristown High School (Varsity Coed Coed Bo
+ wling)
+DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2748:7809560@northwest-jersey-athletic-conference
