@@ -24,16 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ics:DelbartonSchool:vcal_7487-delbartonathletics.org@northwest-jersey
- -athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T142000
-DTEND;TZID=America/New_York:20261211T162000
-SUMMARY:Delbarton School vs Mountain Lakes High School (Varsity Boys Scho
- ol Swimming)
-DESCRIPTION:Varsity Boys School Swimming - Home - 2:20 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7488-delbartonathletics.org@northwest-jersey
  -athletic-conference
 DTSTAMP:20250801T000000Z
@@ -42,6 +32,16 @@ DTEND;TZID=America/New_York:20261215T180000
 SUMMARY:Delbarton School vs Morristown High School (Varsity Boys School S
  wimming)
 DESCRIPTION:Varsity Boys School Swimming - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7487-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T142000
+DTEND;TZID=America/New_York:20261221T162000
+SUMMARY:Delbarton School vs Mountain Lakes High School (Varsity Boys Scho
+ ol Swimming)
+DESCRIPTION:Varsity Boys School Swimming - Home - 2:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7489-delbartonathletics.org@northwest-jersey
