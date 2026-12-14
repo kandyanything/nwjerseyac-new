@@ -561,20 +561,20 @@ SUMMARY:West Morris Mendham vs Roxbury High School (Varsity Girls Girls C
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7532647@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260905T110000
-DTEND;TZID=America/New_York:20260905T130000
-SUMMARY:Roxbury High School at Montclair (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2838:7532646@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260905T110000
 DTEND;TZID=America/New_York:20260905T130000
 SUMMARY:Roxbury High School at Montclair (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2838:7532647@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260905T110000
+DTEND;TZID=America/New_York:20260905T130000
+SUMMARY:Roxbury High School at Montclair (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2838:7602977@northwest-jersey-athletic-conference
@@ -2810,15 +2810,6 @@ SUMMARY:Morris Hills High School at Roxbury High School (Varsity Girls Fi
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7439066@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261029T160000
-DTEND;TZID=America/New_York:20261029T180000
-SUMMARY:Chatham High School vs Roxbury High School (Freshman Girls Girls 
- Soccer)
-DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2564:7439131@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261029T160000
@@ -2826,6 +2817,15 @@ DTEND;TZID=America/New_York:20261029T180000
 SUMMARY:Chatham High School vs Roxbury High School (Junior Varsity Girls 
  Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7439066@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261029T160000
+DTEND;TZID=America/New_York:20261029T180000
+SUMMARY:Chatham High School vs Roxbury High School (Freshman Girls Girls 
+ Soccer)
+DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7439202@northwest-jersey-athletic-conference
@@ -3177,7 +3177,7 @@ SUMMARY:Roxbury High School vs West Morris Mendham (Varsity Coed Coed Swi
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7707161@northwest-jersey-athletic-conference
+UID:ds:2594:7807599@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T150000
 DTEND;TZID=America/New_York:20261210T170000
@@ -3338,7 +3338,7 @@ SUMMARY:Roxbury High School at Whippany Park High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7807748@northwest-jersey-athletic-conference
+UID:ds:2594:7491120@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T150000
@@ -4268,15 +4268,6 @@ SUMMARY:Roxbury High School at Emerson Jr-Sr High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7729590@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T090000
-DTEND;TZID=America/New_York:20270109T110000
-SUMMARY:Roxbury High School at Morristown High School (Varsity Coed Coed 
- Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2838:7808964@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
@@ -4292,6 +4283,15 @@ DTEND;TZID=America/New_York:20270109T110000
 SUMMARY:Roxbury High School at Park Ridge/Emerson (Varsity Boys Boys Wres
  tling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2838:7808965@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Roxbury High School at Morristown High School (Varsity Coed Coed 
+ Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2838:7728185@northwest-jersey-athletic-conference
@@ -4320,7 +4320,7 @@ SUMMARY:Dover High School vs Roxbury High School (Varsity Girls Girls Wre
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7718898@northwest-jersey-athletic-conference
+UID:ds:2838:7784086@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T203000
 DTEND;TZID=America/New_York:20270111T223000
@@ -4329,7 +4329,7 @@ SUMMARY:Roxbury High School at Gill Saint Bernards School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7707171@northwest-jersey-athletic-conference
+UID:ds:2838:7809070@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T170000
@@ -4499,6 +4499,15 @@ SUMMARY:Roxbury High School at West Morris Central (Varsity Girls Girls B
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2564:7809352@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T194500
+DTEND;TZID=America/New_York:20270114T214500
+SUMMARY:Chatham High School vs Roxbury High School (Varsity Girls Girls S
+ wimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2564:7643189@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T194500
@@ -4506,15 +4515,6 @@ DTEND;TZID=America/New_York:20270114T214500
 SUMMARY:Chatham High School vs Roxbury High School (Varsity Boys Boys Swi
  mming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2564:7643240@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T194500
-DTEND;TZID=America/New_York:20270114T214500
-SUMMARY:Chatham High School vs Roxbury High School (Varsity Girls Girls S
- wimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104786207@northwest-jersey-athletic-conference
@@ -4875,7 +4875,7 @@ SUMMARY:Pope John XXIII High School at Roxbury High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2748:7809875@northwest-jersey-athletic-conference
+UID:ds:2748:7729605@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T110000
@@ -5054,7 +5054,7 @@ SUMMARY:Roxbury High School at East Side High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2748:7589628@northwest-jersey-athletic-conference
+UID:ds:2748:7810113@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T170000
 DTEND;TZID=America/New_York:20270128T190000
