@@ -71,11 +71,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2745:7808070@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
 SUMMARY:Morris Catholic High School at TBD (Varsity Girls Girls Basketbal
  l)
-DESCRIPTION:Varsity Girls Girls Basketball - Away
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2745:7562164@northwest-jersey-athletic-conference
@@ -85,6 +85,15 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Morris Catholic High School at TBD (Varsity Girls Girls Basketbal
  l)
 DESCRIPTION:Varsity Girls Girls Basketball - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2745:7812628@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261220T172000
+DTEND;TZID=America/New_York:20261220T192000
+SUMMARY:Morris Catholic High School at TBD (Varsity Girls Girls Basketbal
+ l)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2745:7808345@northwest-jersey-athletic-conference
@@ -112,6 +121,15 @@ DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Morris Catholic High School vs TBD (Varsity Girls Girls Basketbal
  l)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2745:7562237@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270103T114000
+DTEND;TZID=America/New_York:20270103T134000
+SUMMARY:Morris Catholic High School vs TBD (Varsity Girls Girls Basketbal
+ l)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:40 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2745:7457802@northwest-jersey-athletic-conference
@@ -195,22 +213,13 @@ SUMMARY:Morris Catholic High School vs TBD (Varsity Girls Girls Basketbal
 DESCRIPTION:Varsity Girls Girls Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2745:7676164@northwest-jersey-athletic-conference
+UID:ds:2745:7784808@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270124T112000
 DTEND;TZID=America/New_York:20270124T132000
 SUMMARY:Morris Catholic High School at Rutgers Prep School (Varsity Girls
   Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:20 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2745:7784808@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270124T150000
-DTEND;TZID=America/New_York:20270124T170000
-SUMMARY:Morris Catholic High School at Rutgers Prep School (Varsity Girls
-  Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101851927@northwest-jersey-athletic-conference
