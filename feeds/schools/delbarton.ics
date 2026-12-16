@@ -192,6 +192,14 @@ SUMMARY:Dover High School at Delbarton School (Middle School Boys Footbal
 DESCRIPTION:Middle School Boys Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2881:7457857@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260924T160000
+DTEND;TZID=America/New_York:20260924T180000
+SUMMARY:Sparta High School at Delbarton School (Varsity Boys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2881:7457858@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260924T160000
@@ -199,14 +207,6 @@ DTEND;TZID=America/New_York:20260924T180000
 SUMMARY:Sparta High School at Delbarton School (Junior Varsity Boys Boys 
  Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2881:7457857@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260924T160000
-DTEND;TZID=America/New_York:20260924T180000
-SUMMARY:Sparta High School at Delbarton School (Varsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103617150@northwest-jersey-athletic-conference
@@ -796,14 +796,25 @@ SUMMARY:Morristown Beard School vs Delbarton School (Middle School Ice Ho
 DESCRIPTION:Middle School Ice Hockey - Home - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7584-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T154500
+DTEND;TZID=America/New_York:20261210T174500
+SUMMARY:Delbarton School at Pingry (Middle School Boys [W] Delbarton Scho
+ ol Wrestling)
+DESCRIPTION:Middle School Boys [W] Delbarton School Wrestling - Away - 3:
+ 45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7566-delbartonathletics.org@northwest-jersey
  -athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T154500
 DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:Delbarton School at Peck (Middle School Boys [N] Delbarton School
+SUMMARY:Delbarton School at Peck (Middle School Boys [L] Delbarton School
   Wrestling)
-DESCRIPTION:Middle School Boys [N] Delbarton School Wrestling - Away - 3:
+DESCRIPTION:Middle School Boys [L] Delbarton School Wrestling - Away - 3:
  45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -948,16 +959,6 @@ SUMMARY:Montville High School vs Delbarton School (Varsity Boys Boys Bowl
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:DelbartonSchool:vcal_7502-delbartonathletics.org@northwest-jersey
- -athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T160000
-DTEND;TZID=America/New_York:20261214T180000
-SUMMARY:Delbarton School at Princeton Day (Varsity Boys [L] Delbarton Sch
- ool Squash)
-DESCRIPTION:Varsity Boys [L] Delbarton School Squash - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7550-delbartonathletics.org@northwest-jersey
  -athletic-conference
 DTSTAMP:20250801T000000Z
@@ -977,6 +978,16 @@ SUMMARY:Delbarton School at Mount Olive High School (Middle School Boys [
  W] Delbarton School Basketball)
 DESCRIPTION:Middle School Boys [W] Delbarton School Basketball - Away - 4
  :00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7502-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T160000
+DTEND;TZID=America/New_York:20261214T180000
+SUMMARY:Delbarton School at Princeton Day (Varsity Boys [L] Delbarton Sch
+ ool Squash)
+DESCRIPTION:Varsity Boys [L] Delbarton School Squash - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7317-delbartonathletics.org@northwest-jersey
@@ -1026,6 +1037,16 @@ SUMMARY:Delbarton School vs Morristown High School (Varsity Boys [W] Delb
 DESCRIPTION:Varsity Boys [W] Delbarton School Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ics:DelbartonSchool:vcal_7390-delbartonathletics.org@northwest-jersey
+ -athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Delbarton School vs Morristown High School (Freshman Boys [W] Del
+ barton School Basketball)
+DESCRIPTION:Freshman Boys [W] Delbarton School Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7446-delbartonathletics.org@northwest-jersey
  -athletic-conference
 DTSTAMP:20250801T000000Z
@@ -1042,18 +1063,9 @@ UID:ics:DelbartonSchool:vcal_7552-delbartonathletics.org@northwest-jersey
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:Delbarton School vs Morris County VoTech (Boys School Bowling)
-DESCRIPTION:Boys School Bowling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ics:DelbartonSchool:vcal_7390-delbartonathletics.org@northwest-jersey
- -athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T160000
-DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:Delbarton School vs Morristown High School (Freshman Boys [W] Del
- barton School Basketball)
-DESCRIPTION:Freshman Boys [W] Delbarton School Basketball - Home - 4:00 PM
+SUMMARY:Delbarton School vs Morris County VoTech (Boys [W] Delbarton Scho
+ ol Bowling)
+DESCRIPTION:Boys [W] Delbarton School Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:DelbartonSchool:vcal_7530-delbartonathletics.org@northwest-jersey
@@ -1097,7 +1109,7 @@ DESCRIPTION:Junior Varsity Boys [W] Delbarton School Basketball - Home -
  5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2748:7567198@northwest-jersey-athletic-conference
+UID:ds:2748:7807911@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
@@ -2569,7 +2581,7 @@ SUMMARY:Delbarton School at Far Hills Country Day (Middle School Boys Sch
 DESCRIPTION:Middle School Boys School Hockey - Away - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7684155@northwest-jersey-athletic-conference
+UID:ds:2685:7810105@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
