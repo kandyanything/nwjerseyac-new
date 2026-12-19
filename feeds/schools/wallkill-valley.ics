@@ -555,15 +555,6 @@ SUMMARY:Pequannock High School at Wallkill Valley High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2768:7480975@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260912T120000
-DTEND;TZID=America/New_York:20260912T140000
-SUMMARY:North Warren at Wallkill Valley High School (Varsity Coed Coed Ch
- eerleading)
-DESCRIPTION:Varsity Coed Coed Cheerleading - Away - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2768:7480882@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260912T120000
@@ -571,6 +562,15 @@ DTEND;TZID=America/New_York:20260912T140000
 SUMMARY:North Warren at Wallkill Valley High School (Varsity Boys Footbal
  l)
 DESCRIPTION:Varsity Boys Football - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2768:7480975@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T120000
+DTEND;TZID=America/New_York:20260912T140000
+SUMMARY:North Warren at Wallkill Valley High School (Varsity Coed Coed Ch
+ eerleading)
+DESCRIPTION:Varsity Coed Coed Cheerleading - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2649:7474703@northwest-jersey-athletic-conference
@@ -870,15 +870,6 @@ SUMMARY:Parsippany High School at Wallkill Valley High School (Junior Var
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 11:15 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7509533@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T154500
-DTEND;TZID=America/New_York:20260921T174500
-SUMMARY:Hopatcong High School at Wallkill Valley High School (Junior Vars
- ity Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2661:7504574@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260921T154500
@@ -886,6 +877,15 @@ DTEND;TZID=America/New_York:20260921T174500
 SUMMARY:Hopatcong High School vs Wallkill Valley High School (Varsity Gir
  ls Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2661:7509533@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260921T154500
+DTEND;TZID=America/New_York:20260921T174500
+SUMMARY:Hopatcong High School at Wallkill Valley High School (Junior Vars
+ ity Girls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2887:7480925@northwest-jersey-athletic-conference
@@ -1366,15 +1366,6 @@ SUMMARY:Wallkill Valley High School vs Warren Hills Regional School Distr
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2674:7486639@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T160000
-DTEND;TZID=America/New_York:20261008T180000
-SUMMARY:Jefferson Township High School at Wallkill Valley High School (Ju
- nior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2674:7485737@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T160000
@@ -1391,6 +1382,15 @@ DTEND;TZID=America/New_York:20261008T180000
 SUMMARY:Jefferson Township High School at Wallkill Valley High School (Va
  rsity Girls Field Hockey)
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2674:7486639@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T160000
+DTEND;TZID=America/New_York:20261008T180000
+SUMMARY:Jefferson Township High School at Wallkill Valley High School (Ju
+ nior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2919:7688382@northwest-jersey-athletic-conference
@@ -2261,7 +2261,7 @@ SUMMARY:Lenape Valley High School vs Wallkill Valley High School (Varsity
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7483790@northwest-jersey-athletic-conference
+UID:ds:42130:7808201@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
@@ -2288,7 +2288,7 @@ SUMMARY:Hackettstown High School vs Wallkill Valley High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7808230@northwest-jersey-athletic-conference
+UID:ds:42130:7488081@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T173000
 DTEND;TZID=America/New_York:20261221T193000
@@ -2468,7 +2468,7 @@ SUMMARY:Dover High School vs Wallkill Valley High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2674:7808716@northwest-jersey-athletic-conference
+UID:ds:2674:7527194@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -2513,7 +2513,7 @@ SUMMARY:Wallkill Valley High School at East Side High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2649:7808816@northwest-jersey-athletic-conference
+UID:ds:2649:7569437@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T200000
@@ -2648,7 +2648,7 @@ SUMMARY:Wallkill Valley High School at Lenape Valley / Hopat (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7809093@northwest-jersey-athletic-conference
+UID:ds:2909:7568439@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
@@ -2693,7 +2693,7 @@ SUMMARY:Kittatinny High School vs Wallkill Valley High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7457422@northwest-jersey-athletic-conference
+UID:ds:2909:7809159@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
@@ -2774,7 +2774,7 @@ SUMMARY:Kittatinny High School vs Wallkill Valley High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7809235@northwest-jersey-athletic-conference
+UID:ds:2694:7729952@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T150000
 DTEND;TZID=America/New_York:20270114T170000
@@ -2954,7 +2954,7 @@ SUMMARY:Lenape Valley High School at Wallkill Valley High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7809492@northwest-jersey-athletic-conference
+UID:ds:2694:7488074@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T113000
 DTEND;TZID=America/New_York:20270118T133000
@@ -2963,7 +2963,7 @@ SUMMARY:Lenape Valley High School vs Wallkill Valley High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7457427@northwest-jersey-athletic-conference
+UID:ds:2694:7809498@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T123000
 DTEND;TZID=America/New_York:20270118T143000
@@ -3089,7 +3089,7 @@ SUMMARY:Wallkill Valley High School at Passaic Charter (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2661:7809771@northwest-jersey-athletic-conference
+UID:ds:2661:7776668@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T200000
@@ -3098,7 +3098,7 @@ SUMMARY:Hopatcong High School at Wallkill Valley High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7809770@northwest-jersey-athletic-conference
+UID:ds:2694:7776668@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T180000
 DTEND;TZID=America/New_York:20270121T200000
@@ -3242,7 +3242,7 @@ SUMMARY:Dover High School at Wallkill Valley High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7810052@northwest-jersey-athletic-conference
+UID:ds:2887:7729961@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T150000
 DTEND;TZID=America/New_York:20270127T170000
