@@ -1007,15 +1007,6 @@ SUMMARY:Sussex County Tech High School vs Lenape Valley High School (Vars
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_8998_20260903t200000zapi.veracross.co
- m@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260903T160000
-DTEND;TZID=America/New_York:20260903T180000
-SUMMARY:Morristown Beard School at Mt. Lakes (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_8999_20260903t200000zapi.veracross.co
  m@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -1024,6 +1015,15 @@ DTEND;TZID=America/New_York:20260903T180000
 SUMMARY:Morristown Beard School vs Mt. Lakes (Junior Varsity Girls Girls 
  Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_8998_20260903t200000zapi.veracross.co
+ m@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260903T160000
+DTEND;TZID=America/New_York:20260903T180000
+SUMMARY:Morristown Beard School at Mt. Lakes (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7550585@northwest-jersey-athletic-conference
@@ -1035,15 +1035,6 @@ SUMMARY:Parsippany High School vs Academy of Saint Elizabeth (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 9:51 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2686:7470578@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260904T130000
-DTEND;TZID=America/New_York:20260904T150000
-SUMMARY:Kittatinny High School vs Newton High School (Junior Varsity Girl
- s Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2686:7470568@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260904T130000
@@ -1053,13 +1044,13 @@ SUMMARY:Kittatinny High School vs Newton High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7497391@northwest-jersey-athletic-conference
+UID:ds:2686:7470578@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260904T131500
-DTEND;TZID=America/New_York:20260904T151500
-SUMMARY:Hanover Park High School at Mountain Lakes High School (Varsity G
- irls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 1:15 PM
+DTSTART;TZID=America/New_York:20260904T130000
+DTEND;TZID=America/New_York:20260904T150000
+SUMMARY:Kittatinny High School vs Newton High School (Junior Varsity Girl
+ s Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2642:7450775@northwest-jersey-athletic-conference
@@ -1069,6 +1060,15 @@ DTEND;TZID=America/New_York:20260904T151500
 SUMMARY:Hanover Park High School vs Mountain Lakes High School (Junior Va
  rsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 1:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2642:7497391@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260904T131500
+DTEND;TZID=America/New_York:20260904T151500
+SUMMARY:Hanover Park High School at Mountain Lakes High School (Varsity G
+ irls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 1:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102227796@northwest-jersey-athletic-conference
@@ -1368,15 +1368,6 @@ SUMMARY:Chatham High School at Morristown High School (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2913:7450806@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T160000
-DTEND;TZID=America/New_York:20260908T180000
-SUMMARY:Villa Walsh Academy vs Hanover Park High School (Junior Varsity G
- irls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2913:7450870@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T160000
@@ -1384,6 +1375,15 @@ DTEND;TZID=America/New_York:20260908T180000
 SUMMARY:Villa Walsh Academy at Hanover Park High School (Varsity Girls Gi
  rls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2913:7450806@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T160000
+DTEND;TZID=America/New_York:20260908T180000
+SUMMARY:Villa Walsh Academy vs Hanover Park High School (Junior Varsity G
+ irls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7529079@northwest-jersey-athletic-conference
@@ -2324,15 +2324,6 @@ SUMMARY:Sussex County Tech High School at Vernon Township High School (Ju
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2909:7503261@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260914T160000
-DTEND;TZID=America/New_York:20260914T180000
-SUMMARY:Vernon Township High School at Sussex County Technical High Schoo
- l (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2909:7533390@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T160000
@@ -2340,6 +2331,15 @@ DTEND;TZID=America/New_York:20260914T180000
 SUMMARY:Vernon Township High School vs Sussex County Technical High Schoo
  l (Junior Varsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2909:7503261@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260914T160000
+DTEND;TZID=America/New_York:20260914T180000
+SUMMARY:Vernon Township High School at Sussex County Technical High Schoo
+ l (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2913:7502826@northwest-jersey-athletic-conference
@@ -2738,15 +2738,6 @@ SUMMARY:Parsippany High School vs Boonton High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7496228@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T160000
-DTEND;TZID=America/New_York:20260916T180000
-SUMMARY:Pope John XXIII High School at Mount Olive High School (Varsity G
- irls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2816:7496261@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T160000
@@ -2754,6 +2745,15 @@ DTEND;TZID=America/New_York:20260916T180000
 SUMMARY:Pope John XXIII High School at Mount Olive High School (Junior Va
  rsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2816:7496228@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T160000
+DTEND;TZID=America/New_York:20260916T180000
+SUMMARY:Pope John XXIII High School at Mount Olive High School (Varsity G
+ irls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2940:7514980@northwest-jersey-athletic-conference
@@ -4866,15 +4866,6 @@ SUMMARY:West Morris Central vs Randolph High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7509669@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T160000
-DTEND;TZID=America/New_York:20261008T180000
-SUMMARY:Kinnelon High School vs Sparta High School (Varsity Girls Girls T
- ennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2685:7509670@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T160000
@@ -4882,6 +4873,15 @@ DTEND;TZID=America/New_York:20261008T180000
 SUMMARY:Kinnelon High School at Sparta High School (Junior Varsity Girls 
  Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2685:7509669@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T160000
+DTEND;TZID=America/New_York:20261008T180000
+SUMMARY:Kinnelon High School vs Sparta High School (Varsity Girls Girls T
+ ennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_7955_20261008t200000zapi.veracross.co
