@@ -16,6 +16,11 @@ on:
     # it honours can drift 20-45 minutes.
     - cron: '0 0,3,6,9,12,15,16,17,18,19,21 * * *'
   workflow_dispatch:         # and on demand
+    inputs:
+      digitalsports_now:
+        description: 'Read DigitalSports now instead of waiting for its daily turn'
+        type: boolean
+        default: false
 
 concurrency:
   group: schedule-rebuild
@@ -40,6 +45,8 @@ jobs:
         run: cp data/schedule.json /tmp/previous-schedule.json || echo "no previous build"
 
       - name: Fetch every school
+        env:
+          DS_NOW: ${{ inputs.digitalsports_now && '1' || '' }}
         run: node scripts/build-schedule.js
 
       # DigitalSports is read once a day at most. Record that straight away, so a
