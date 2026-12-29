@@ -3753,11 +3753,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104901036@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261230T204500
-DTEND;TZID=America/New_York:20261230T224500
+DTSTART;TZID=America/New_York:20261230T164500
+DTEND;TZID=America/New_York:20261230T184500
 SUMMARY:West Morris Mendham at Ramsey/Indian Hills (Varsity Boys Boys Ice
   Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:45 PM
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101137929@northwest-jersey-athletic-conference
@@ -3842,13 +3842,13 @@ SUMMARY:Montville High School vs Mendham High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7808581@northwest-jersey-athletic-conference
+UID:arb:101647490@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T173000
 DTEND;TZID=America/New_York:20270104T193000
-SUMMARY:Pope John XXIII High School at West Morris Mendham (Varsity Girls
+SUMMARY:West Morris Mendham vs Pope John XXIII High School (Varsity Girls
   Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105476494@northwest-jersey-athletic-conference
@@ -3878,13 +3878,13 @@ SUMMARY:Montville High School vs Mendham High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101647490@northwest-jersey-athletic-conference
+UID:ds:2816:7457547@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
-SUMMARY:West Morris Mendham vs Pope John XXIII High School (Varsity Girls
+SUMMARY:Pope John XXIII High School at West Morris Mendham (Varsity Girls
   Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104804004@northwest-jersey-athletic-conference
@@ -4031,6 +4031,24 @@ SUMMARY:West Morris Mendham at Chatham High School (Varsity Coed Coed Swi
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104778986@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Morris Knolls High School vs Mendham High School (Varsity Girls G
+ irls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104778973@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Morris Knolls High School vs Mendham High School (Varsity Boys Bo
+ ys Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101647232@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
@@ -4083,24 +4101,6 @@ DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:West Morris Mendham vs Chatham High School (Varsity Boys Boys Bas
  ketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104778986@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Morris Knolls High School vs Mendham High School (Varsity Girls G
- irls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Home
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104778973@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Morris Knolls High School vs Mendham High School (Varsity Boys Bo
- ys Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2790:7707232@northwest-jersey-athletic-conference
@@ -6403,20 +6403,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:103569256@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270520T160000
-DTEND;TZID=America/New_York:20270520T180000
-SUMMARY:West Morris Mendham at Chatham High School (Varsity Girls Softbal
- l)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2564:7684055@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270520T161500
 DTEND;TZID=America/New_York:20270520T181500
-SUMMARY:Chatham High School vs West Morris Mendham (Varsity Girls Softbal
+SUMMARY:West Morris Mendham at Chatham High School (Varsity Girls Softbal
  l)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7695237@northwest-jersey-athletic-conference
