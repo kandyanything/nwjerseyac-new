@@ -3557,20 +3557,20 @@ SUMMARY:Randolph High School at Delbarton School (Varsity Boys Boys Swimm
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7796100@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T160000
-DTEND;TZID=America/New_York:20261209T180000
-SUMMARY:Randolph High School vs TBD (Varsity Boys Boys Indoor Track)
-DESCRIPTION:Varsity Boys Boys Indoor Track - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2825:7804345@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
 DTEND;TZID=America/New_York:20261209T180000
 SUMMARY:Randolph High School vs TBD (Varsity Girls Girls Indoor Track)
 DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2825:7796100@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T160000
+DTEND;TZID=America/New_York:20261209T180000
+SUMMARY:Randolph High School vs TBD (Varsity Boys Boys Indoor Track)
+DESCRIPTION:Varsity Boys Boys Indoor Track - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2825:7824785@northwest-jersey-athletic-conference
@@ -3690,20 +3690,20 @@ SUMMARY:Randolph High School vs Princeton High School (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Home - 5:50 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7851574@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Randolph High School vs TBD (Varsity Girls Girls Indoor Track)
-DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2825:7796545@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:Randolph High School vs TBD (Varsity Boys Boys Indoor Track)
 DESCRIPTION:Varsity Boys Boys Indoor Track - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2825:7851574@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Randolph High School vs TBD (Varsity Girls Girls Indoor Track)
+DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2825:7547378@northwest-jersey-athletic-conference
@@ -3868,7 +3868,7 @@ SUMMARY:West Morris Central vs Randolph High School (Varsity Boys Boys Ic
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7807956@northwest-jersey-athletic-conference
+UID:ds:2791:7458046@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
@@ -3886,15 +3886,6 @@ SUMMARY:Morris Knolls High School vs Randolph High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7668881@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T143000
-DTEND;TZID=America/New_York:20261217T163000
-SUMMARY:Randolph High School at Morris Knolls High School (Varsity Girls 
- Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2825:7668841@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T143000
@@ -3902,6 +3893,15 @@ DTEND;TZID=America/New_York:20261217T163000
 SUMMARY:Randolph High School at Morris Knolls High School (Varsity Boys B
  oys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2825:7668881@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T143000
+DTEND;TZID=America/New_York:20261217T163000
+SUMMARY:Randolph High School at Morris Knolls High School (Varsity Girls 
+ Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101182524@northwest-jersey-athletic-conference
@@ -4030,7 +4030,7 @@ SUMMARY:Morris Knolls High School at Randolph High School (Junior Varsity
 DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 5:55 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7753300@northwest-jersey-athletic-conference
+UID:ds:2825:7808191@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261220T175500
 DTEND;TZID=America/New_York:20261220T195500
@@ -4225,6 +4225,15 @@ DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T133000
 SUMMARY:Randolph High School at North Hunterdon High School (Varsity Girl
  s Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2825:7665061@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T113000
+DTEND;TZID=America/New_York:20261227T133000
+SUMMARY:Randolph High School at Ridge High School (Varsity Girls Girls Ba
+ sketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -4748,7 +4757,7 @@ SUMMARY:Parsippany Hills High School vs Randolph High School (Freshman Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7809144@northwest-jersey-athletic-conference
+UID:ds:2790:7669423@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -4775,12 +4784,21 @@ SUMMARY:Parsippany Hills High School at Randolph High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7578393@northwest-jersey-athletic-conference
+UID:ds:2790:7809171@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Parsippany High School at Randolph High School (Varsity Girls Gir
  ls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2791:7809171@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T210000
+SUMMARY:Parsippany Hills High School at Randolph High School (Varsity Gir
+ ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4791,15 +4809,6 @@ DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Parsippany Hills High School vs Randolph High School (Varsity Boy
  s Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2791:7809171@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T190000
-DTEND;TZID=America/New_York:20270112T210000
-SUMMARY:Parsippany Hills High School at Randolph High School (Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_8970_20270113t210000zapi.veracross.co
@@ -5495,7 +5504,7 @@ SUMMARY:Montville High School at Randolph High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7810013@northwest-jersey-athletic-conference
+UID:ds:2816:7546888@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -5630,7 +5639,7 @@ SUMMARY:Randolph High School vs Roxbury High School (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7819738@northwest-jersey-athletic-conference
+UID:ds:2825:7819739@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T210000
@@ -5657,7 +5666,7 @@ SUMMARY:Randolph High School at Whippany Park High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2825:7663966@northwest-jersey-athletic-conference
+UID:ds:2825:7789382@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T110000
@@ -6449,7 +6458,7 @@ SUMMARY:Hanover Park High School at Randolph High School (Varsity Boys Ba
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7848744@northwest-jersey-athletic-conference
+UID:ds:2642:7851836@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270322T160000
 DTEND;TZID=America/New_York:20270322T180000
@@ -6701,7 +6710,7 @@ SUMMARY:Hanover Park High School vs Randolph High School (Varsity Boys Ba
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2642:7848745@northwest-jersey-athletic-conference
+UID:ds:2642:7851837@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270331T160000
 DTEND;TZID=America/New_York:20270331T180000

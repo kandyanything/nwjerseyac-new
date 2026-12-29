@@ -23,12 +23,48 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2748:7809102@northwest-jersey-athletic-conference
+UID:ds:2748:7683130@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
 SUMMARY:Morristown High School vs Delbarton School (Unified Coed Coed Bow
  ling)
 DESCRIPTION:Unified Coed Coed Bowling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2748:7874042@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270210T150000
+DTEND;TZID=America/New_York:20270210T170000
+SUMMARY:Morristown High School vs Parsippany Hills High School (Unified C
+ oed Coed Bowling)
+DESCRIPTION:Unified Coed Coed Bowling - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2790:7874042@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270210T150000
+DTEND;TZID=America/New_York:20270210T170000
+SUMMARY:Parsippany High School at Morristown High School (Unified Coed Co
+ ed Bowling)
+DESCRIPTION:Unified Coed Coed Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2748:7874044@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T150000
+DTEND;TZID=America/New_York:20270217T170000
+SUMMARY:Morristown High School vs Pequannock High School (Unified Coed Co
+ ed Bowling)
+DESCRIPTION:Unified Coed Coed Bowling - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2748:7874048@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270225T150000
+DTEND;TZID=America/New_York:20270225T170000
+SUMMARY:Morristown High School vs West Milford High School (Unified Coed 
+ Coed Bowling)
+DESCRIPTION:Unified Coed Coed Bowling - Home - 3:00 PM
 END:VEVENT
 END:VCALENDAR

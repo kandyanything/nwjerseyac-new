@@ -153,16 +153,16 @@ SUMMARY:Morristown High School vs TBD (Var-JV Coed Coed Indoor Track)
 DESCRIPTION:Var-JV Coed Coed Indoor Track - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7808245@northwest-jersey-athletic-conference
+UID:ds:2754:7765976@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;TZID=America/New_York:20261222T163000
+DTEND;TZID=America/New_York:20261222T183000
 SUMMARY:Mountain Lakes High School vs TBA NJ (Varsity Coed Coed Indoor Tr
  ack)
-DESCRIPTION:Varsity Coed Coed Indoor Track - Home
+DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2754:7765976@northwest-jersey-athletic-conference
+UID:ds:2754:7808245@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -211,7 +211,16 @@ SUMMARY:Morristown High School vs TBD (Var-JV Coed Coed Indoor Track)
 DESCRIPTION:Var-JV Coed Coed Indoor Track - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7808630@northwest-jersey-athletic-conference
+UID:ds:2754:7766046@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T183000
+SUMMARY:Mountain Lakes High School vs TBA NJAC (Varsity Coed Coed Indoor 
+ Track)
+DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2838:7728164@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T183000
@@ -220,15 +229,6 @@ DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2754:7808595@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Mountain Lakes High School vs TBA NJAC (Varsity Coed Coed Indoor 
- Track)
-DESCRIPTION:Varsity Coed Coed Indoor Track - Home
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2754:7766046@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -304,7 +304,7 @@ SUMMARY:Pope John XXIII High School at TBA NJAC (Varsity Coed Coed Indoor
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2748:7809032@northwest-jersey-athletic-conference
+UID:ds:2748:7710052@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T163000
 DTEND;TZID=America/New_York:20270111T183000
@@ -338,7 +338,7 @@ SUMMARY:Mountain Lakes High School vs TBA NJ (Varsity Coed Coed Indoor Tr
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2748:7809114@northwest-jersey-athletic-conference
+UID:ds:2748:7776592@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
@@ -346,21 +346,21 @@ SUMMARY:Morristown High School vs TBD (Var-JV Coed Coed Indoor Track)
 DESCRIPTION:Var-JV Coed Coed Indoor Track - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2816:7809118@northwest-jersey-athletic-conference
+UID:ds:2940:7826517@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T160000
+DTEND;TZID=America/New_York:20270112T180000
+SUMMARY:Whippany Park High School at TBD (Varsity Coed Coed Indoor Track)
+DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2816:7743444@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Pope John XXIII High School at TBA NJAC (Varsity Coed Coed Indoor
   Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2940:7826517@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T160000
-DTEND;TZID=America/New_York:20270113T180000
-SUMMARY:Whippany Park High School at TBD (Varsity Coed Coed Indoor Track)
-DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7683908@northwest-jersey-athletic-conference
@@ -461,7 +461,7 @@ SUMMARY:Chatham High School vs TBA NJ (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2838:7728202@northwest-jersey-athletic-conference
+UID:ds:2838:7809939@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000

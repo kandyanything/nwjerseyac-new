@@ -2575,16 +2575,6 @@ SUMMARY:Morris Knolls High School at Chatham High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_8552_20261014t200000zapi.veracross.co
- m@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261014T160000
-DTEND;TZID=America/New_York:20261014T180000
-SUMMARY:Morristown Beard School at Chatham High School (Varsity Girls Gir
- ls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_8553_20261014t200000zapi.veracross.co
  m@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -2593,6 +2583,16 @@ DTEND;TZID=America/New_York:20261014T180000
 SUMMARY:Morristown Beard School vs Chatham High School (Junior Varsity Gi
  rls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_8552_20261014t200000zapi.veracross.co
+ m@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261014T160000
+DTEND;TZID=America/New_York:20261014T180000
+SUMMARY:Morristown Beard School at Chatham High School (Varsity Girls Gir
+ ls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7536142@northwest-jersey-athletic-conference
@@ -3586,6 +3586,15 @@ SUMMARY:Chatham High School vs TBA NJ (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2913:7807573@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T160000
+DTEND;TZID=America/New_York:20261209T180000
+SUMMARY:Villa Walsh Academy vs Chatham High School (Varsity Girls Girls B
+ asketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2564:7833556@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -3602,15 +3611,6 @@ DTEND;TZID=America/New_York:20261209T180000
 SUMMARY:Chatham High School vs TBA NJ (Varsity Coed Unified Sports Basket
  ball)
 DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2913:7807573@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T160000
-DTEND;TZID=America/New_York:20261209T180000
-SUMMARY:Villa Walsh Academy vs Chatham High School (Varsity Girls Girls B
- asketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2913:7484182@northwest-jersey-athletic-conference
@@ -4243,6 +4243,15 @@ SUMMARY:Chatham High School at Delbarton School (Varsity Boys Boys Ice Ho
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2564:7587156@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T060000
+DTEND;TZID=America/New_York:20261226T080000
+SUMMARY:Chatham High School vs TBA NJ (Junior Varsity Boys Boys Ice Hocke
+ y)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 6:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2564:7535196@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T103000
@@ -4288,7 +4297,7 @@ SUMMARY:Chatham High School vs Hillsborough Athletics (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7535798@northwest-jersey-athletic-conference
+UID:ds:2564:7808355@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261227T103000
 DTEND;TZID=America/New_York:20261227T123000
@@ -4301,8 +4310,8 @@ UID:ds:2564:7535197@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261227T133000
 DTEND;TZID=America/New_York:20261227T153000
-SUMMARY:Chatham High School vs TBA NJ (Junior Varsity Boys Boys Basketbal
- l)
+SUMMARY:Chatham High School vs Cranford High School (Junior Varsity Boys 
+ Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4353,11 +4362,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7837494@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T103000
-DTEND;TZID=America/New_York:20261229T123000
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Chatham High School vs Hillsborough Athletics (Junior Varsity Gir
  ls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 10:30 AM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7808398@northwest-jersey-athletic-conference
@@ -4657,13 +4666,22 @@ SUMMARY:Chatham High School vs Morristown High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7808781@northwest-jersey-athletic-conference
+UID:ds:2564:7707169@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T150000
 DTEND;TZID=America/New_York:20270107T170000
 SUMMARY:Chatham High School at Roxbury High School (Varsity Coed Coed Bow
  ling)
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7808781@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T153000
+DTEND;TZID=America/New_York:20270107T173000
+SUMMARY:Chatham High School at Roxbury High School (Varsity Coed Coed Bow
+ ling)
+DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7726955@northwest-jersey-athletic-conference
@@ -4702,15 +4720,6 @@ SUMMARY:Sparta High School at Chatham High School (Varsity Boys Boys Wres
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7659120@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T193000
-DTEND;TZID=America/New_York:20270107T213000
-SUMMARY:Chatham High School at West Morris Mendham (Varsity Boys Boys Swi
- mming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2564:7659132@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T193000
@@ -4718,6 +4727,15 @@ DTEND;TZID=America/New_York:20270107T213000
 SUMMARY:Chatham High School at West Morris Mendham (Varsity Girls Girls S
  wimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7659120@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T213000
+SUMMARY:Chatham High School at West Morris Mendham (Varsity Boys Boys Swi
+ mming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104742185@northwest-jersey-athletic-conference
@@ -4979,13 +4997,22 @@ SUMMARY:Chatham High School vs TBA NJ (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7679443@northwest-jersey-athletic-conference
+UID:ds:2564:7809223@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
 SUMMARY:Chatham High School vs Parsippany Hills High School (Varsity Boys
   Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7809227@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T203000
+SUMMARY:Chatham High School at Pope John XXIII Middle School (Varsity Boy
+ s Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7692289@northwest-jersey-athletic-conference
@@ -4995,15 +5022,6 @@ DTEND;TZID=America/New_York:20270113T203000
 SUMMARY:Chatham High School vs Morris Catholic High School (Varsity Coed 
  Coed Fencing)
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2564:7809226@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T183000
-DTEND;TZID=America/New_York:20270113T203000
-SUMMARY:Chatham High School at Pope John XXIII Middle School (Varsity Boy
- s Boys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7809244@northwest-jersey-athletic-conference
@@ -5042,7 +5060,7 @@ SUMMARY:Chatham High School vs Sparta High School (Junior Varsity Girls G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7534597@northwest-jersey-athletic-conference
+UID:ds:2564:7535214@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -5096,15 +5114,6 @@ SUMMARY:Chatham High School at Hoboken High School (Varsity Girls Girls I
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7809352@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T194500
-DTEND;TZID=America/New_York:20270114T214500
-SUMMARY:Chatham High School vs Roxbury High School (Varsity Girls Girls S
- wimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2564:7643189@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T194500
@@ -5112,6 +5121,15 @@ DTEND;TZID=America/New_York:20270114T214500
 SUMMARY:Chatham High School vs Roxbury High School (Varsity Boys Boys Swi
  mming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2564:7643240@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T194500
+DTEND;TZID=America/New_York:20270114T214500
+SUMMARY:Chatham High School vs Roxbury High School (Varsity Girls Girls S
+ wimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7534508@northwest-jersey-athletic-conference
@@ -5149,7 +5167,7 @@ SUMMARY:Chatham High School at Kinnelon High School (Varsity Boys Boys Ic
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:40 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2685:7809378@northwest-jersey-athletic-conference
+UID:ds:2685:7587233@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T164000
 DTEND;TZID=America/New_York:20270115T184000
@@ -5203,7 +5221,7 @@ SUMMARY:Chatham High School vs Wayne Valley High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7809481@northwest-jersey-athletic-conference
+UID:ds:2564:7730661@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T174000
 DTEND;TZID=America/New_York:20270117T194000
@@ -5608,7 +5626,7 @@ SUMMARY:Chatham High School vs Madison High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 6:10 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2564:7625999@northwest-jersey-athletic-conference
+UID:ds:2564:7809929@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000
