@@ -630,16 +630,6 @@ SUMMARY:Morris County School of Technology vs Parsippany High School (Jun
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_8793_20260925t194500zapi.veracross.co
- m@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260925T154500
-DTEND;TZID=America/New_York:20260925T174500
-SUMMARY:Morristown Beard School at Morris County School of Technology (Ju
- nior Varsity Girls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_8792_20260925t194500zapi.veracross.co
  m@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -648,6 +638,16 @@ DTEND;TZID=America/New_York:20260925T174500
 SUMMARY:Morristown Beard School at Morris County School of Technology (Va
  rsity Girls Girls Soccer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_8793_20260925t194500zapi.veracross.co
+ m@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260925T154500
+DTEND;TZID=America/New_York:20260925T174500
+SUMMARY:Morristown Beard School at Morris County School of Technology (Ju
+ nior Varsity Girls Girls Soccer)
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7496789@northwest-jersey-athletic-conference
@@ -1429,22 +1429,13 @@ SUMMARY:Morris County School of Technology at Mount Olive High School (Va
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7753955@northwest-jersey-athletic-conference
+UID:ds:42130:7807507@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
 DTEND;TZID=America/New_York:20261208T180000
 SUMMARY:Morris County School of Technology at Dover High School (Varsity 
  Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42130:7647001@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T173000
-DTEND;TZID=America/New_York:20261208T193000
-SUMMARY:Morris County School of Technology at Morris Knolls High School (
- Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7515384@northwest-jersey-athletic-conference
@@ -1454,6 +1445,15 @@ DTEND;TZID=America/New_York:20261208T193000
 SUMMARY:Morris County School of Technology at Mount Olive High School (Ju
  nior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7647001@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T173000
+DTEND;TZID=America/New_York:20261208T193000
+SUMMARY:Morris County School of Technology at Morris Knolls High School (
+ Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7807561@northwest-jersey-athletic-conference
@@ -1492,7 +1492,7 @@ SUMMARY:Morris County School of Technology vs Parsippany High School (Var
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2791:7578065@northwest-jersey-athletic-conference
+UID:ds:2791:7807687@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T160000
 DTEND;TZID=America/New_York:20261211T180000
@@ -1546,24 +1546,6 @@ SUMMARY:Morris County School of Technology at Parsippany Hills High Schoo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7857297@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T083000
-DTEND;TZID=America/New_York:20261212T103000
-SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Girls Girls
-  Indoor Track)
-DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 8:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42130:7857323@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T083000
-DTEND;TZID=America/New_York:20261212T103000
-SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Boys
-  Boys Indoor Track)
-DESCRIPTION:Junior Varsity Boys Boys Indoor Track - Home - 8:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:42130:7857307@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T083000
@@ -1582,7 +1564,25 @@ SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Boys Boys I
 DESCRIPTION:Varsity Boys Boys Indoor Track - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7683371@northwest-jersey-athletic-conference
+UID:ds:42130:7857297@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T083000
+DTEND;TZID=America/New_York:20261212T103000
+SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Girls Girls
+  Indoor Track)
+DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 8:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7857323@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T083000
+DTEND;TZID=America/New_York:20261212T103000
+SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Boys
+  Boys Indoor Track)
+DESCRIPTION:Junior Varsity Boys Boys Indoor Track - Home - 8:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7807840@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -1699,15 +1699,6 @@ SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Boys Boys I
 DESCRIPTION:Varsity Boys Boys Indoor Track - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7857308@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T083000
-DTEND;TZID=America/New_York:20261219T103000
-SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Girl
- s Girls Indoor Track)
-DESCRIPTION:Junior Varsity Girls Girls Indoor Track - Home - 8:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:42130:7857298@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T083000
@@ -1724,6 +1715,15 @@ DTEND;TZID=America/New_York:20261219T103000
 SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Boys
   Boys Indoor Track)
 DESCRIPTION:Junior Varsity Boys Boys Indoor Track - Home - 8:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7857308@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T083000
+DTEND;TZID=America/New_York:20261219T103000
+SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Girl
+ s Girls Indoor Track)
+DESCRIPTION:Junior Varsity Girls Girls Indoor Track - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7647015@northwest-jersey-athletic-conference
@@ -2068,7 +2068,7 @@ SUMMARY:Morris County School of Technology vs Sussex County Technical Hig
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7647025@northwest-jersey-athletic-conference
+UID:ds:2887:7808972@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
@@ -2437,24 +2437,6 @@ SUMMARY:Morris County School of Technology at Boonton High School (Varsit
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42130:7857302@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T160000
-DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Girls Girls
-  Indoor Track)
-DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42130:7857328@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T160000
-DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Boys
-  Boys Indoor Track)
-DESCRIPTION:Junior Varsity Boys Boys Indoor Track - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:42130:7857252@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
@@ -2471,6 +2453,24 @@ DTEND;TZID=America/New_York:20270125T180000
 SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Girl
  s Girls Indoor Track)
 DESCRIPTION:Junior Varsity Girls Girls Indoor Track - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7857302@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T160000
+DTEND;TZID=America/New_York:20270125T180000
+SUMMARY:Morris County School of Technology vs TBA NJ (Varsity Girls Girls
+  Indoor Track)
+DESCRIPTION:Varsity Girls Girls Indoor Track - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7857328@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T160000
+DTEND;TZID=America/New_York:20270125T180000
+SUMMARY:Morris County School of Technology vs TBA NJ (Junior Varsity Boys
+  Boys Indoor Track)
+DESCRIPTION:Junior Varsity Boys Boys Indoor Track - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42130:7784818@northwest-jersey-athletic-conference
