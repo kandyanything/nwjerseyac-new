@@ -72,6 +72,15 @@ nwjerseyac-new/
 4. Configure custom domain (if applicable)
 5. Deploy
 
+## Visitor statistics
+
+Google Analytics is loaded by `js/analytics.js`, which every public page includes in its `<head>`. The measurement ID lives only in that file. A new page needs `<script src="js/analytics.js" async></script>` before `</head>` and the Privacy link in its footer.
+
+- Only visits to nwjerseyac.org are counted; previews and local copies are not.
+- Google's advertising features are switched off, and `privacy.html` says so. Change one and update the other.
+- To count a sponsor's views and clicks, add `data-sponsor="Name"` and `data-sponsor-slot="home-top"` (where it sits) to the sponsor's link.
+- To leave your own visits out, use the button on `privacy.html` once in each browser you use.
+
 ## Maintenance
 
 ### Updating School Arbiter Live URLs
