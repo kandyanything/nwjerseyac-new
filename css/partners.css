@@ -253,3 +253,11 @@
   .fx-smile-arc { stroke-dashoffset: 0 !important; }
 }
 @media print { .pp-slot { display: none !important; } }
+
+/* ---------- finished image/video ads keep their shape on every screen ---------- */
+.pp:has(> .pp-media) { padding: 0; }
+/* side box: always 300 x 600; below the schedule on tablets and phones, centred */
+.pp--right:has(> .pp-media) { display: block; min-height: 0; aspect-ratio: 1 / 2; }
+@media (max-width: 1179px) { .pp-slot--right .pp-frame:has(.pp-media) { max-width: 300px; margin-inline: auto; } }
+/* top banner on phones: the phone artwork (800 x 280) at its own shape, at least 124px tall */
+@media (max-width: 760px) { .pp--top:has(> .pp-media) { display: block; height: auto; min-height: 124px; aspect-ratio: 20 / 7; } }
