@@ -1524,9 +1524,9 @@ UID:ds:2825:7868236@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270329T041500
 DTEND;TZID=America/New_York:20270329T061500
-SUMMARY:Randolph High School at Wayne Hills High School (Junior Varsity B
+SUMMARY:Randolph High School vs Wayne Hills High School (Junior Varsity B
  oys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 AM
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7614571@northwest-jersey-athletic-conference
@@ -2005,16 +2005,6 @@ SUMMARY:West Morris Central vs Delbarton School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_11042_20270331t200000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270331T160000
-DTEND;TZID=America/New_York:20270331T180000
-SUMMARY:Morristown Beard School at Whippany Park High School (Varsity Bas
- eball)
-DESCRIPTION:Varsity Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_11086_20270331t200000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -2023,6 +2013,16 @@ DTEND;TZID=America/New_York:20270331T180000
 SUMMARY:Morristown Beard School vs Whippany Park High School (Junior Vars
  ity Baseball)
 DESCRIPTION:Junior Varsity Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_11042_20270331t200000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270331T160000
+DTEND;TZID=America/New_York:20270331T180000
+SUMMARY:Morristown Beard School at Whippany Park High School (Varsity Bas
+ eball)
+DESCRIPTION:Varsity Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2564:7695151@northwest-jersey-athletic-conference
@@ -2729,16 +2729,6 @@ SUMMARY:West Morris Mendham at Chatham High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_11087_20270405t200000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T160000
-DTEND;TZID=America/New_York:20270405T180000
-SUMMARY:Morristown Beard School vs Pequannock High School (Junior Varsity
-  Baseball)
-DESCRIPTION:Junior Varsity Baseball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_11045_20270405t200000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -2747,6 +2737,16 @@ DTEND;TZID=America/New_York:20270405T180000
 SUMMARY:Morristown Beard School at Pequannock High School (Varsity Baseba
  ll)
 DESCRIPTION:Varsity Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_11087_20270405t200000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T160000
+DTEND;TZID=America/New_York:20270405T180000
+SUMMARY:Morristown Beard School vs Pequannock High School (Junior Varsity
+  Baseball)
+DESCRIPTION:Junior Varsity Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2594:7649627@northwest-jersey-athletic-conference
@@ -3265,22 +3265,6 @@ SUMMARY:Morristown High School at Pope John XXIII High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2790:7847269@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270408T160000
-DTEND;TZID=America/New_York:20270408T180000
-SUMMARY:Parsippany High School at TBD (Varsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2790:7847363@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270408T160000
-DTEND;TZID=America/New_York:20270408T180000
-SUMMARY:Parsippany High School at TBD (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106211161@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270408T160000
@@ -3341,6 +3325,24 @@ DTSTART;TZID=America/New_York:20270408T160000
 DTEND;TZID=America/New_York:20270408T180000
 SUMMARY:Mountain Lakes High School at Parsippany High School (Junior Vars
  ity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2790:7847269@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270408T160000
+DTEND;TZID=America/New_York:20270408T180000
+SUMMARY:Parsippany High School at Parsippany High School (Varsity Boys Ba
+ seball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2790:7847363@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270408T160000
+DTEND;TZID=America/New_York:20270408T180000
+SUMMARY:Parsippany High School at Parsippany High School (Junior Varsity 
+ Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3655,6 +3657,15 @@ SUMMARY:West Morris Mendham at Scotch Plains-Fanwood High School (Varsity
 DESCRIPTION:Varsity Boys Baseball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ics:MorristownBeardSchool:event_11050_20270410t150000zapi.veracross.c
+ om@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270410T110000
+DTEND;TZID=America/New_York:20270410T130000
+SUMMARY:Morristown Beard School vs Kinnelon High School (Varsity Baseball)
+DESCRIPTION:Varsity Baseball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ics:MorristownBeardSchool:event_11089_20270410t150000zapi.veracross.c
  om@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
@@ -3663,15 +3674,6 @@ DTEND;TZID=America/New_York:20270410T130000
 SUMMARY:Morristown Beard School at Kinnelon High School (Junior Varsity B
  aseball)
 DESCRIPTION:Junior Varsity Baseball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ics:MorristownBeardSchool:event_11050_20270410t150000zapi.veracross.c
- om@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270410T110000
-DTEND;TZID=America/New_York:20270410T130000
-SUMMARY:Morristown Beard School vs Kinnelon High School (Varsity Baseball)
-DESCRIPTION:Varsity Baseball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2685:7722483@northwest-jersey-athletic-conference
@@ -3868,21 +3870,21 @@ SUMMARY:High Point High School at Newton High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2694:7823575@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T160000
-DTEND;TZID=America/New_York:20270412T180000
-SUMMARY:Lenape Valley High School vs Veritas Christian Academy (Varsity B
- oys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:42130:7645916@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T160000
 DTEND;TZID=America/New_York:20270412T180000
 SUMMARY:Morris County School of Technology vs Hopatcong High School (Vars
  ity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2694:7823575@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
+SUMMARY:Lenape Valley High School vs Veritas Christian Academy (Varsity B
+ oys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4179,6 +4181,15 @@ SUMMARY:Chatham High School at Sparta High School (Freshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2594:7873595@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T160000
+DTEND;TZID=America/New_York:20270414T180000
+SUMMARY:Dover High School vs North Warren Regional Middle Sch (Middle Sch
+ ool Boys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2642:7612629@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270414T160000
@@ -4431,6 +4442,15 @@ SUMMARY:Morristown Beard School vs Morris Catholic High School (Varsity B
 DESCRIPTION:Varsity Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2594:7873596@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T160000
+DTEND;TZID=America/New_York:20270416T180000
+SUMMARY:Dover High School at Boonton Middle School (Middle School Boys Ba
+ seball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2634:7844824@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270416T160000
@@ -4446,6 +4466,24 @@ DTEND;TZID=America/New_York:20270416T180000
 SUMMARY:Hackettstown High School at North Warren (Junior Varsity Boys Bas
  eball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7811764@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T160000
+DTEND;TZID=America/New_York:20270416T180000
+SUMMARY:Morris County School of Technology at Hanover Park High School (J
+ unior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42130:7811765@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T160000
+DTEND;TZID=America/New_York:20270416T180000
+SUMMARY:Morris County School of Technology at Hanover Park High School (V
+ arsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7645917@northwest-jersey-athletic-conference
@@ -4482,24 +4520,6 @@ DTEND;TZID=America/New_York:20270416T180000
 SUMMARY:Morris Catholic High School vs Morristown Beard School (Varsity B
  oys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42130:7811764@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T160000
-DTEND;TZID=America/New_York:20270416T180000
-SUMMARY:Morris County School of Technology at Hanover Park High School (J
- unior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42130:7811765@northwest-jersey-athletic-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T160000
-DTEND;TZID=America/New_York:20270416T180000
-SUMMARY:Morris County School of Technology at Hanover Park High School (V
- arsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2825:7848641@northwest-jersey-athletic-conference
@@ -5217,13 +5237,22 @@ SUMMARY:Dover High School vs Sussex County Technical High School (Varsity
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2594:7649641@northwest-jersey-athletic-conference
+UID:ds:2594:7811913@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T160000
 DTEND;TZID=America/New_York:20270421T180000
 SUMMARY:Dover High School vs Sussex County Technical High School (Junior 
  Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7873597@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T160000
+DTEND;TZID=America/New_York:20270421T180000
+SUMMARY:Dover High School vs Pope John XXIII Middle School (Middle School
+  Boys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7614585@northwest-jersey-athletic-conference
@@ -5395,6 +5424,15 @@ SUMMARY:Pope John XXIII High School vs Sparta High School (Freshman Boys
 DESCRIPTION:Freshman Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2816:7873597@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T160000
+DTEND;TZID=America/New_York:20270421T180000
+SUMMARY:Pope John XXIII High School at Dover High School (Middle School B
+ oys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2825:7614529@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T160000
@@ -5421,7 +5459,7 @@ SUMMARY:Sussex County Tech High School at Dover High School (Varsity Boys
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2887:7649641@northwest-jersey-athletic-conference
+UID:ds:2887:7811913@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T160000
 DTEND;TZID=America/New_York:20270421T180000
@@ -5491,6 +5529,15 @@ DTEND;TZID=America/New_York:20270423T180000
 SUMMARY:Mount Olive High School vs West Essex High School (Middle School 
  Boys Baseball)
 DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7873598@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270423T160000
+DTEND;TZID=America/New_York:20270423T180000
+SUMMARY:Dover High School at Briarcliff Middle School (Middle School Boys
+  Baseball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2661:7646452@northwest-jersey-athletic-conference
@@ -6166,6 +6213,15 @@ SUMMARY:Chatham High School at Roxbury High School (Freshman Boys Basebal
 DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2594:7873599@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T160000
+DTEND;TZID=America/New_York:20270428T180000
+SUMMARY:Dover High School vs Bernardsville Middle School (Middle School B
+ oys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2745:7770848@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T160000
@@ -6288,6 +6344,15 @@ DTEND;TZID=America/New_York:20270430T173000
 SUMMARY:Hopatcong High School vs Lenape Valley High School (Varsity Boys 
  Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7873600@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T160000
+DTEND;TZID=America/New_York:20270430T180000
+SUMMARY:Dover High School vs Boonton Middle School (Middle School Boys Ba
+ seball)
+DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2634:7776887@northwest-jersey-athletic-conference
@@ -6849,6 +6914,15 @@ SUMMARY:Dover High School at Hopatcong High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2594:7873601@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T160000
+DTEND;TZID=America/New_York:20270505T180000
+SUMMARY:Dover High School at North Warren Regional Middle Sch (Middle Sch
+ ool Boys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2649:7572929@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T160000
@@ -7105,6 +7179,15 @@ DTEND;TZID=America/New_York:20270507T180000
 SUMMARY:Dover High School at Belvidere High School (Junior Varsity Boys B
  aseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7873602@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T160000
+DTEND;TZID=America/New_York:20270507T180000
+SUMMARY:Dover High School at Bernardsville Middle School (Middle School B
+ oys Baseball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2642:7612792@northwest-jersey-athletic-conference
@@ -7886,6 +7969,15 @@ SUMMARY:Dover High School at North Warren (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2594:7873603@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270512T160000
+DTEND;TZID=America/New_York:20270512T180000
+SUMMARY:Dover High School vs Briarcliff Middle School (Middle School Boys
+  Baseball)
+DESCRIPTION:Middle School Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2634:7572932@northwest-jersey-athletic-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270512T160000
@@ -8190,6 +8282,15 @@ DTEND;TZID=America/New_York:20270514T180000
 SUMMARY:Pequannock High School at Governor Livingston High School (Junior
   Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2594:7873604@northwest-jersey-athletic-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T160000
+DTEND;TZID=America/New_York:20270514T180000
+SUMMARY:Dover High School at West Essex Middle School (Middle School Boys
+  Baseball)
+DESCRIPTION:Middle School Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2642:7620443@northwest-jersey-athletic-conference
